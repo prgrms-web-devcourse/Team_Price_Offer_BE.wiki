@@ -35,6 +35,11 @@
 ## 쪽지
 |HTTP 메소드|URI|설명|
 |--|--|--|
-|POST|/messages/members/{memberId}|[특정 사용자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)|
-|GET|/messages/members/{memberId}|[특정 사용자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))|
-|DELETE|/messages/members/{memberId}|[특정 사용자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|
+|POST|/messages?memberId={memberId}|[특정 사용자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)|
+|GET|/messages?memberId={memberId}|[특정 사용자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))|
+|DELETE|/messages?memberId={memberId}|[특정 사용자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|
+
+## 검색
+|HTTP 메소드|URI|설명|
+|--|--|--|
+|GET|/search/{query}|[키워드 검색](./키워드_검색(페이징))|
