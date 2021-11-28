@@ -5,7 +5,7 @@
 |HTTP 메소드|URI|설명|
 |--|--|--|
 |POST|/members/emailLogin|[email로그인](./email로그인)|
-|POST|/members/socialLogin|[social로그인](./social로그인)|
+|GET|/members/socialLogin?token={jwt-token}|[social로그인](./social로그인)|
 |POST|/members/new/emailValidation|[email중복확인](./email중복확인)|
 |POST|/members/new/socialValidation|[social중복확인](./social중복확인)|
 |POST|/members/new|[회원가입](./회원가입)|
