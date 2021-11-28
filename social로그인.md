@@ -2,12 +2,6 @@
 
 ### Header
 - Content-Type: application/json
-- Authorization: {type} {credentials}
-
-### Body
-|변수|타입|설명|
-|--|--|--|
-|-|-|-|
 
 ## Response
 
