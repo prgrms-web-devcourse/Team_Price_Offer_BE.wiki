@@ -27,6 +27,7 @@
 |--|--|--|
 |POST|/articles|[게시글 작성](./게시글_작성)|
 |GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|
+|GET|/articles/hot|[실시간 인기 게시글 조회(페이징)](./실시간_인기_게시글_조회(페이징))|
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|
 |GET|/articles/{articleId}/imagesUrls|[단건 게시글 이미지 조회](./단건_게시글_이미지_조회)|
 |GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|
