@@ -16,6 +16,7 @@
 |GET|/members/{memberId}/profiles|[사용자 프로필 조회](./사용자_프로필_조회)|
 |GET|/members/{memberId}/profiles/articles/buies|[사용자가 판매한 게시글 조회(페이징)](.사용자가_판매한_게시글_조회(페이징))|
 |GET|/members/{memberId}/profiles/articles/sells|[사용자가 구매한 게시글 조회(페이징)](.사용자가_구매한_게시글_조회(페이징))|
+|GET|/members/{memberId}/profiles/articles/likes|[사용자가 좋아한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|
 |GET|/members/{memberId}/profiles/reviews|[사용자 거래후기 조회](./사용자_거래후기_조회)|
 |POST|/members/{memberId}/profiles/reviews|[사용자 거래후기 추가](./사용자_거래후기_추가)|
 
