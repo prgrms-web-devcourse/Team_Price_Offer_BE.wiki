@@ -12,6 +12,7 @@
 |PUT|/members/{memberId}|[회원정보 수정](./회원정보_수정)|
 |POST|/members/ids|[아이디 찾기](./아이디_찾기)|
 |POST|/members/passwords|[비밀번호 찾기](./비밀번호_찾기)|
+|POST|/members/{memberId}/profiles/images|[사용자 프로필 이미지 등록](./사용자_프로필_이미지_등록)|
 |GET|/members/{memberId}/profiles|[사용자 프로필 조회](./사용자_프로필_조회)|
 |GET|/members/{memberId}/profiles/articles|[사용자가 작성한 게시글 조회](.사용자가_작성한_게시글_조회)|
 |GET|/members/{memberId}/profiles/reviews|[사용자 거래후기 조회](./사용자_거래후기_조회)|
