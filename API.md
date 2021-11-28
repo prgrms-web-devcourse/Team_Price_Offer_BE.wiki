@@ -6,8 +6,8 @@
 |--|--|--|
 |POST|/members/emailLogin|[email로그인](./email로그인)|
 |POST|/members/socialLogin|[social로그인](./social로그인)|
-|POST|/members/emailLogin/check|[email중복확인](./email중복확인)|
-|POST|/members/socialLogin/check|[social중복확인](./social중복확인)|
+|POST|/members/new/emailValidation|[email중복확인](./email중복확인)|
+|POST|/members/new/socialValidation|[social중복확인](./social중복확인)|
 |POST|/members/new|[회원가입](./회원가입)|
 |PUT|/members/logout|[로그아웃](./로그아웃)|
 |DELETE|/members/{memberId}|[회원탈퇴](./회원탈퇴)|
