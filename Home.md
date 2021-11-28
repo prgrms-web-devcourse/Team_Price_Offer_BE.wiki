@@ -2,4 +2,5 @@
 
 ### [백엔드 노션](https://www.notion.so/backend-devcourse/6ee7bbe45c984bb2ae7e3994d4aaaaf2)
 
-### [API 명세서](/.API명세서)
+### API 명세서
+- [API docs](./API)
