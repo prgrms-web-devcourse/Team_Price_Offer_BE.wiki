@@ -3,12 +3,17 @@
 ### Header
 - Content-Type: application/json
 
+### Body
+|필드|타입|값|설명|
+|--|--|--|--|
+|email|STRING|example@gamil.com|이메일|
+|password|STRING|example123|비밀번호|
 
 ## Response
 
 ### Header
 - Content-Type: application/json
-
+나중에 
 ### Body
 
 #### 구조
