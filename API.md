@@ -19,7 +19,7 @@
 |--|--|--|
 |PATCH|/members|[회원정보 수정](./회원정보_수정)|
 |GET|/members/me|[내 프로필 조회](./내_프로필_조회)|
-|PATCH|/members/profiles/image-urls|[사용자 프로필 이미지 수정](./사용자_프로필_이미지_등록)|
+|PATCH|/members/profiles/image-urls|[사용자 프로필 이미지 수정](./사용자_프로필_이미지_수정)|
 |GET|/members/{memberId}/profiles|[사용자 프로필 조회](./사용자_프로필_조회)|
 |GET|/members/{memberId}/profiles/articles/buies|[사용자가 판매한 게시글 조회(페이징)](.사용자가_판매한_게시글_조회(페이징))|
 |GET|/members/{memberId}/profiles/articles/sells|[사용자가 구매한 게시글 조회(페이징)](.사용자가_구매한_게시글_조회(페이징))|
