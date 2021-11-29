@@ -4,10 +4,10 @@
 ## 사용자
 |HTTP 메소드|URI|설명|
 |--|--|--|
-|GET|/members/emailLogin?token={jwt-token}|[email로그인](./email로그인)|
-|GET|/members/socialLogin?token={jwt-token}|[social로그인](./social로그인)|
-|POST|/members/new/emailValidation|[email중복확인](./email중복확인)|
-|POST|/members/new/socialValidation|[social중복확인](./social중복확인)|
+|POST|/members/email-login|[email로그인](./email로그인)|
+|POST|/members/social-login|[social로그인](./social로그인)|
+|POST|/members/new/email-validation|[email중복확인](./email중복확인)|
+|POST|/members/new/social-validation|[social중복확인](./social중복확인)|
 |POST|/members/new|[회원가입](./회원가입)|
 |PUT|/members/logout|[로그아웃](./로그아웃)|
 |DELETE|/members/{memberId}|[회원탈퇴](./회원탈퇴)|
