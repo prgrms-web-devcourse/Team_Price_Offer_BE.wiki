@@ -8,7 +8,7 @@
 |POST|/members/social-login|[social로그인](./social로그인)|
 |POST|/members/new/email-validation|[email중복확인](./email중복확인)|
 |POST|/members/new/social-validation|[social중복확인](./social중복확인)|
-|POST|/members/new|[회원가입](./회원가입)|
+|POST|/members|[회원가입](./회원가입)|
 |PUT|/members/logout|[로그아웃](./로그아웃)|
 |DELETE|/members/{memberId}|[회원탈퇴](./회원탈퇴)|
 |PUT|/members/{memberId}|[회원정보 수정](./회원정보_수정)|
