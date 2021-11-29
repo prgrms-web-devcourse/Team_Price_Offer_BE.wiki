@@ -17,7 +17,7 @@
 ## 사용자
 |HTTP 메소드|URI|설명|
 |--|--|--|
-|PATCH|/members/me|[내 정보 수정](./회원정보_수정)|
+|PATCH|/members/me|[내 정보 수정](./내_정보_수정)|
 |GET|/members/me|[내 프로필 조회](./내_프로필_조회)|
 |PATCH|/members/profiles/image-urls|[사용자 프로필 이미지 수정](./사용자_프로필_이미지_수정)|
 |GET|/members/{memberId}/profiles|[사용자 프로필 조회](./사용자_프로필_조회)|
