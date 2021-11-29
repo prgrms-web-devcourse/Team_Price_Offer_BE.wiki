@@ -2,12 +2,12 @@
 
 ### Header
 - Content-Type: application/json
-- Authorization: {type} {credentials}
 
 ### Body
-|변수|타입|설명|
-|--|--|--|
-|-|-|-|
+|변수|타입|예시|설명|
+|--|--|--|--|
+|email|STRING|duplicate@gmail.com|이메일|
+
 
 ## Response
 
@@ -26,4 +26,8 @@
 #### 예시
 |statusCode|message|
 |--|--|
-|200|"Success"|
+|200|"사용 가능한 이메일입니다."|
+|200|"이미 존재하는 이메일입니다."|
+보류
+
+
