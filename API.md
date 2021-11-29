@@ -13,7 +13,7 @@
 |DELETE|/members/{memberId}|[회원탈퇴](./회원탈퇴)|
 |PUT|/members/{memberId}|[회원정보 수정](./회원정보_수정)|
 |POST|/members/ids|[아이디 찾기](./아이디_찾기)|
-|POST|/members/passwords|[비밀번호 찾기](./비밀번호_찾기)|
+|POST|/members/passwords|[비밀번호 변경](./비밀번호_찾기)|
 |POST|/members/{memberId}/profiles/images|[사용자 프로필 이미지 등록](./사용자_프로필_이미지_등록)|
 |GET|/members/{memberId}/profiles|[사용자 프로필 조회](./사용자_프로필_조회)|
 |GET|/members/{memberId}/profiles/articles/buies|[사용자가 판매한 게시글 조회(페이징)](.사용자가_판매한_게시글_조회(페이징))|
@@ -38,9 +38,10 @@
 ## 쪽지
 |HTTP 메소드|URI|설명|
 |--|--|--|
-|POST|/messages?memberId={memberId}|[특정 사용자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)|
-|GET|/messages?memberId={memberId}|[특정 사용자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))|
-|DELETE|/messages?memberId={memberId}|[특정 사용자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|
+|POST|/messages/members/{memberId}|[특정 사용자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)|
+|GET|/messages/members/{memberId}|[특정 사용자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))|
+|DELETE|/messages/members/{memberId}|[특정 사용자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|
+|GET|/messages|[내가보낸 모든 쪽지 목록 조회](./내가보낸_모든_쪽지_목록_조회)|
 
 ## 검색
 |HTTP 메소드|URI|설명|
