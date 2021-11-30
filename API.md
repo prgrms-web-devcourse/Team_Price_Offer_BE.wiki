@@ -40,6 +40,7 @@
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|
 |PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)|
+|GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)|
 
 ## 쪽지
 |HTTP 메소드|URI|설명|
