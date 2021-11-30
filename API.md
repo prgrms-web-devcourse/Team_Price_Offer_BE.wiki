@@ -53,4 +53,5 @@
 ## 검색
 |HTTP 메소드|URI|설명|
 |--|--|--|
-|GET|/search/{query}|[키워드 검색](./키워드_검색(페이징))|
+|GET|/search/articles/{query}|[키워드 검색](./키워드_검색(페이징))|
+|GET|/search/articles?minprice={minprice}&maxprice={maxprice}|[키워드 검색](./키워드_검색(페이징))|
