@@ -26,7 +26,7 @@
 |GET|/members/{memberId}/profiles/articles/likes|[사용자가 좋아한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|
 |GET|/members/{memberId}/profiles/reviews|[사용자 거래후기 조회](./사용자_거래후기_조회)|
 |POST|/members/{memberId}/profiles/reviews|[사용자 거래후기 추가](./사용자_거래후기_추가)|
-|GET|/members/{memberId}/articles/{articleId}/reiviews|[후기 남겼는지 확인](./후기_남겼는지_확인)|
+|GET|/members/{memberId}/articles/{articleId}/reviews|[후기 남겼는지 확인](./후기_남겼는지_확인)|
 
 ## 게시글
 |HTTP 메소드|URI|설명|
