@@ -39,6 +39,7 @@
 |GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|
 |PATCH|/articles/{articleId}/offers/{offerId}|[가격채택](./가격채택)|
+|PATCH|/articles/{articleId}/trade-status/{trade-status}|[판매 상태 변경](./판매_상태_변경)|
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|
 |PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)|
 |GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)|
