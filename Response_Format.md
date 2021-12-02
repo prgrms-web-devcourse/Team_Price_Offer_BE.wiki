@@ -76,10 +76,132 @@
     "price": 20000,
     "mainImageUrl": "main_image_url",
     "createdDate": "2021-12-02 19:19:18",
-    "modifiedDate": null
+    "modifiedDate": null,
+    "likeCounts": 32,
+    liked": false
   }
 }
 ```
+
+비로그인 사용자에 대해서는 `liked`필드가 `false` 로 응답된다.
+
+
+## Multiple_Articles
+
+```json
+{
+  "pageInfo": {
+    "currentPage": 1,
+    "lastPage": 5,
+    "countPerPage": 10,
+    "totalSize": 50
+  },
+  "articles": [
+    {
+      "id": 1,
+      "author": {
+        "id": 1,
+        "email": "awesomeo184@gmail.com",
+        "appleLevel": 1
+        "nickname": "awesomeo184",
+        "profileImage": "profile_image_url",
+        "address": "동대문구 회기동"
+      },
+      "title": "article_title1",
+      "content": "article_content",
+      "category": {
+        "code": 1,
+        "name": "인기매물"
+      },
+      "tradeStatus": {
+        "code": 2,
+        "name": "예약중"
+      },
+      "tradeArea": "동대문구 회기동",
+      "tradeMethod": {
+        "code": 2,
+        "name": "직거래"
+      },
+      "quantity": 1,
+      "price": 20000,
+      "mainImageUrl": "main_image_url",
+      "createdDate": "2021-12-02 19:19:18",
+      "modifiedDate": null,
+      "likeCounts": 32,
+	    "liked": false
+    },
+    {
+      "id": 2,
+      "author": {
+        "id": 1,
+        "email": "awesomeo184@gmail.com",
+        "appleLevel": 1
+        "nickname": "awesomeo184",
+        "profileImage": "profile_image_url",
+        "address": "동대문구 회기동"
+      },
+      "title": "article_title2",
+      "content": "article_content",
+      "category": {
+        "code": 1,
+        "name": "인기매물"
+      },
+      "tradeStatus": {
+        "code": 2,
+        "name": "예약중"
+      },
+      "tradeArea": "동대문구 회기동",
+      "tradeMethod": {
+        "code": 2,
+        "name": "직거래"
+      },
+      "quantity": 1,
+      "price": 20000,
+      "mainImageUrl": "main_image_url",
+      "createdDate": "2021-12-02 19:19:18",
+      "modifiedDate": null,
+      "likeCounts": 32,
+	    "liked": false
+    },
+    {
+      "id": 1,
+      "author": {
+        "id": 1,
+        "email": "awesomeo184@gmail.com",
+        "appleLevel": 1
+        "nickname": "awesomeo184",
+        "profileImage": "profile_image_url",
+        "address": "동대문구 회기동"
+      },
+      "title": "article_title3",
+      "content": "article_content",
+      "category": {
+        "code": 1,
+        "name": "인기매물"
+      },
+      "tradeStatus": {
+        "code": 2,
+        "name": "예약중"
+      },
+      "tradeArea": "동대문구 회기동",
+      "tradeMethod": {
+        "code": 2,
+        "name": "직거래"
+      },
+      "quantity": 1,
+      "price": 20000,
+      "mainImageUrl": "main_image_url",
+      "createdDate": "2021-12-02 19:19:18",
+      "modifiedDate": null,
+      "likeCounts": 32,
+	    "liked": false
+    }
+  ]
+}
+```
+
+
+
 
 
 
