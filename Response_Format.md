@@ -25,7 +25,6 @@
 ```
 
 
-
 # Member
 
 ```json
@@ -35,10 +34,13 @@
     "token": "jwt.token.here",
     "email": "awesomeo184@gmail.com",
     "appleLevel": 1
-    "username": "awesomeo184",
+    "nickname": "awesomeo184",
     "profile_image": "profile_image.jpg",
     "address": "동대문구 회기동"
   }
 }
 ```
+
+카카오 로그인의 경우 `email` 필드는 카카오의 고유 회원 식별 아이디로 대체되며 `address` 필드는 빈 값으로 대체됨
+
 
