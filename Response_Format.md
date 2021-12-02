@@ -15,7 +15,7 @@
       "token": "jwt.token.here",
       "email": "awesomeo184@gmail.com",
       "appleLevel": 1
-      "username": "awesomeo184",
+      "nickname": "awesomeo184",
       "profileImage": "profile_image_url",
       "address": "동대문구 회기동"
     }
