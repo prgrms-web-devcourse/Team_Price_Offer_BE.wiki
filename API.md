@@ -43,8 +43,8 @@
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)||
 |PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)||
 |GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)||
-|POST|/articles/{articelId}/like-articles|[게시글 좋아요](./게시글_좋아요)||
-|DELETE|/articles/{articelId}/like-articles|[게시글 좋아요 취소](./게시글_좋아요_취소)||
+|POST|/articles/{articleId}/like-articles|[게시글 좋아요](./게시글_좋아요)||
+|DELETE|/articles/{articleId}/like-articles|[게시글 좋아요 취소](./게시글_좋아요_취소)||
 
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|
