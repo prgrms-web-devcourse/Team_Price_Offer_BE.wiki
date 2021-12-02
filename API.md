@@ -41,7 +41,7 @@
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)||
 |PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)||
 |GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)||
-|PUT|/articles/{articleId}/likeArticles|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)||
+|PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)||
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)||
 
 ## 쪽지
