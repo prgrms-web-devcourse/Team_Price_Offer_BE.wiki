@@ -1,4 +1,3 @@
-#
 
 모든 응답 헤더는 `Content-Type: application-json`을 포함한다.
 
@@ -43,7 +42,7 @@
 
 카카오 로그인의 경우 `email` 필드는 카카오의 고유 회원 식별 아이디로 대체되며 `address` 필드는 빈 값으로 대체됨
 
-# Single_Artice
+# Artice
 
 ```json
 {
@@ -86,7 +85,7 @@
 비로그인 사용자에 대해서는 `liked`필드가 `false` 로 응답된다.
 
 
-# Multiple_Articles
+# Articles
 
 ```json
 {
@@ -200,7 +199,22 @@
 }
 ```
 
+# Offer
 
+```json
+{
+  "id": 23,
+  "offerer": {
+    "id": 1,
+    "nickname": "awesomeo184",
+    "address": "동대문구 회기동"
+  },
+  "articleId": 2,
+  "price": 1500,
+  "createdDate": "2021-12-02 19:19:18",
+  "isSelected": false
+}
+```
 
 
 
