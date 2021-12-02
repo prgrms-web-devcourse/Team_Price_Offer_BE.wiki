@@ -218,9 +218,120 @@
 }
 ```
 
+# Review
+
+```json
+{
+  "review": {
+    "id": 4,
+    "reviewer": {
+      "id": 1,
+      "nickname": "awesomeo184",
+      "appleLevel": 1
+    },
+    "reviewee": {
+      "id": 2,
+      "nickname": "awesomeT",
+      "appleLevel": 1
+    }
+    "reviewedArticle": {
+      "id": 1,
+      "title": "exam title"
+    },
+    "reviewScore": {
+      "score": 2,
+      "name": "좋아요"
+    },
+    "content": "쿨거래 조아요"
+    "createdDate": "2021-12-02 19:19:18"
+  }
+}
+```
 
 
+# Reviews
 
+```json
+{
+  "pageInfo": {
+    "currentPage": 1,
+    "lastPage": 5,
+    "countPerPage": 3,
+    "totalSize": 15
+  },
+  "reviews": [
+    {
+      "id": 4,
+      "reviewer": {
+        "id": 1,
+        "nickname": "awesomeo184",
+        "appleLevel": 1
+      },
+      "reviewee": {
+        "id": 2,
+        "nickname": "awesomeT",
+        "appleLevel": 1
+      }
+      "reviewedArticle": {
+      "id": 1,
+      "title": "exam title"
+      },
+      "reviewScore": {
+      "score": 2,
+      "name": "좋아요"
+      },
+      "content": "쿨거래 조아요"
+      "createdDate": "2021-12-02 19:19:18"
+    },
+    {
+      "id": 5,
+      "reviewer": {
+        "id": 1,
+        "nickname": "awesomeo184",
+        "appleLevel": 1
+      },
+      "reviewee": {
+        "id": 2,
+        "nickname": "awesomeT",
+        "appleLevel": 1
+      }
+      "reviewedArticle": {
+      "id": 1,
+      "title": "exam title"
+      },
+      "reviewScore": {
+      "score": 2,
+      "name": "좋아요"
+      },
+      "content": "쿨거래 조아요"
+      "createdDate": "2021-12-02 19:19:18"
+    },
+    {
+      "id": 6,
+      "reviewer": {
+        "id": 1,
+        "nickname": "awesomeo184",
+        "appleLevel": 1
+      },
+      "reviewee": {
+        "id": 2,
+        "nickname": "awesomeT",
+        "appleLevel": 1
+      }
+      "reviewedArticle": {
+      "id": 1,
+      "title": "exam title"
+      },
+      "reviewScore": {
+      "score": 2,
+      "name": "좋아요"
+      },
+      "content": "쿨거래 조아요"
+      "createdDate": "2021-12-02 19:19:18"
+    },
+  ]
+}
+```
 
 
 
