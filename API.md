@@ -4,15 +4,13 @@
 ## 인증 인가
 |HTTP 메소드|URI|설명|인증여부|
 |--|--|--|--|
-|POST|/members/emailLogin|[email로그인](./email로그인)||
-|POST|/members/socialLogin|[social로그인](./social로그인)||
-|POST|/members/new/emailValidation|[email중복확인](./email중복확인)||
-|POST|/members/new/socialValidation|[social중복확인](./social중복확인)||
-|POST|/members|[회원가입](./회원가입)||
-|PUT|/members/logout|[로그아웃](./로그아웃)||
-|DELETE|/members/{memberId}|[회원탈퇴](./회원탈퇴)||
-|POST|/members/ids|[아이디 찾기](./아이디_찾기)||
-|POST|/members/passwords|[비밀번호 변경](./비밀번호_변경)||
+|POST|/members|[회원가입](./회원가입)|X|
+|POST|/members/login|[email로그인](./email로그인)|X|
+|POST|/members//login/oauth2/code/kakao|[social로그인](./social로그인)|X|
+|GET|/members?email={email}|[email중복확인](./email중복확인)|X|
+|POST|/members/logout|[로그아웃](./로그아웃)|O|
+|DELETE|/members|[회원탈퇴](./회원탈퇴)|O|
+
 
 ## 사용자
 |HTTP 메소드|URI|설명|인증여부|
