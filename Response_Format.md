@@ -203,16 +203,18 @@
 
 ```json
 {
-  "id": 23,
-  "offerer": {
-    "id": 1,
-    "nickname": "awesomeo184",
-    "address": "동대문구 회기동"
-  },
-  "articleId": 2,
-  "price": 1500,
-  "createdDate": "2021-12-02 19:19:18",
-  "isSelected": false
+  "offer": {
+    "id": 23,
+    "offerer": {
+      "id": 1,
+      "nickname": "awesomeo184",
+      "address": "동대문구 회기동"
+    },
+    "articleId": 2,
+    "price": 1500,
+    "createdDate": "2021-12-02 19:19:18",
+    "isSelected": false
+  }
 }
 ```
 
