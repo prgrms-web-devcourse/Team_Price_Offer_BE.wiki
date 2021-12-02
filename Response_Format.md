@@ -86,7 +86,7 @@
 비로그인 사용자에 대해서는 `liked`필드가 `false` 로 응답된다.
 
 
-## Multiple_Articles
+# Multiple_Articles
 
 ```json
 {
