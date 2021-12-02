@@ -18,17 +18,17 @@
 |PUT|/members/me|[개인정보 수정](./개인정보_수정)|O|
 |GET|/members/me|[개인정보 조회](./개인정보_조회)|O|
 |PATCH|/members/profiles/imageUrls|[프로필 이미지 수정](./프로필_이미지_수정)||
-|GET|/members/{memberId}/profiles/articles/buys&page=0&size=10&sortBy=createdDate|[사용자가 구매한 게시글 조회(페이징)](.사용자가_구매한_게시글_조회(페이징))|X|
-|GET|/members/{memberId}/profiles/articles/sells&page=0&size=10&sortBy=createdDate|[사용자가 판매한 게시글 조회(페이징)](.사용자가_판매한_게시글_조회(페이징))|X|
-|GET|/members/{memberId}/profiles/articles/likes&page=0&size=10&sortBy=createdDate|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O|
+|GET|/members/{memberId}/profiles/articles/buys|[사용자가 구매한 게시글 조회(페이징)](.사용자가_구매한_게시글_조회(페이징))|X|
+|GET|/members/{memberId}/profiles/articles/sells|[사용자가 판매한 게시글 조회(페이징)](.사용자가_판매한_게시글_조회(페이징))|X|
+|GET|/members/{memberId}/profiles/articles/likes|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O|
 |GET|/members/{memberId}/profiles/reviews|[사용자 거래후기 조회](./사용자_거래후기_조회)||
 
 ## 게시글
 |HTTP 메소드|URI|설명|인증여부|
 |--|--|--|--|
 |POST|/articles|[게시글 작성](./게시글_작성)|O|
-|GET|/articles&page=0&size=10&sortBy=createdDate|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X|
-|GET|/articles?keyword=macbook&categoryCode=1&tradeMethod=2&priceMin=1000&priceMax=5000&page=0&size=10&sortBy=createdDate|[게시글 검색](./게시글_검색)|X|
+|GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X|
+|GET|/articles|[게시글 검색(필터링, 페이징)](./게시글_검색)|X|
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|
 |GET|/articles/{articleId}/offers|[한 게시물에 대한 거래제안 조회](./한_게시물에_대한_거래제안_조회)|X|
 |GET|/articles/{articleId}/imageUrls|[한 게시글의 이미지 목록 조회](./한_게시글의_이미지_목록_조회)|X|
