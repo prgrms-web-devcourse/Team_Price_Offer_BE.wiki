@@ -11,7 +11,7 @@
   "code": 200,
   "message": "Success",
   "data": {
-    "member": {{
+    "member": {
       "id": 1,
       "token": "jwt.token.here",
       "email": "awesomeo184@gmail.com",
@@ -19,6 +19,7 @@
       "username": "awesomeo184",
       "profile_image": "profile_image.jpg",
       "address": "동대문구 회기동"
+    }
   }
 }
 ```
