@@ -59,7 +59,8 @@
 
 # Response Format
 
-`Member`
+## Member
+
 ```json
 {
   "id": 1,
