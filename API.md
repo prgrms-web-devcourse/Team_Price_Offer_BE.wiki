@@ -25,7 +25,6 @@
 |GET|/members/{memberId}/profiles/articles/sells|[사용자가 판매한 게시글 조회(페이징)](.사용자가_판매한_게시글_조회(페이징))||
 |GET|/members/{memberId}/profiles/articles/likes|[사용자가 좋아한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))||
 |GET|/members/{memberId}/profiles/reviews|[사용자 거래후기 조회](./사용자_거래후기_조회)||
-|POST|/members/{memberId}/profiles/reviews|[사용자 거래후기 추가](./사용자_거래후기_추가)||
 
 ## 게시글
 |HTTP 메소드|URI|설명|인증여부|
@@ -44,6 +43,7 @@
 |PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)||
 |GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)||
 |PUT|/articles/{articleId}/like-articles|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)||
+|POST|/articles/{articleId}/reviews|[사용자 거래후기 추가](./사용자_거래후기_추가)||
 
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|
