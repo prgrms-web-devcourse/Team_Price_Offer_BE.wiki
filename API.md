@@ -46,30 +46,14 @@
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|
 |--|--|--|--|
-|POST|/messages/articles/{articleId}|[특정 판매자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)||
-|GET|/messages/articles/{articleId}|[특정 판매자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))||
-|DELETE|/messages/articles/{articleId}|[특정 판매자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)||
-|GET|/messages|[내가보낸 모든 쪽지 목록 조회](./내가보낸_모든_쪽지_목록_조회)||
+|POST|/messages/articles/{articleId}|[특정 판매자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)|O|
+|GET|/messages/articles/{articleId}|[특정 판매자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))|O|
+|DELETE|/messages/articles/{articleId}|[특정 판매자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|O|
+|GET|/messages|[내가보낸 모든 쪽지 목록 조회](./내가보낸_모든_쪽지_목록_조회)|O|
 
 ## 검색
 |HTTP 메소드|URI|설명|인증여부|
 |--|--|--|--|
-|GET|/search/articles/{query}|[키워드 검색(페이징)](./키워드_검색(페이징))||
-|GET|/search/articles?minprice={minprice}&maxprice={maxprice}|[가격범위 검색(페이징)](./가격범위_검색(페이징))||
-|GET|/search/articles/categories/{categoryId}|[카테고리 검색(페이징)](./카테고리_검색(페이징))||
-
-# Response Format
-
-## Member
-
-```json
-{
-  "id": 1,
-  "token": "jwt.token.here",
-  "email": "awesomeo184@gmail.com",
-  "appleLevel": 1
-  "username": "awesomeo184",
-  "profile_image": "profile_image.jpg",
-  "address": "동대문구 회기동"
-}
-```
+|GET|/search/articles/{query}|[키워드 검색(페이징)](./키워드_검색(페이징))|X|
+|GET|/search/articles?minprice={minprice}&maxprice={maxprice}|[가격범위 검색(페이징)](./가격범위_검색(페이징))|X|
+|GET|/search/articles/categories/{categoryId}|[카테고리 검색(페이징)](./카테고리_검색(페이징))|X|
