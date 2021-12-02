@@ -33,7 +33,7 @@ User
       "token": "jwt.token.here",
       "email": "awesomeo184@gmail.com",
       "nickname": "awesomeo184",
-      "profile_image": null,
+      "profile_image": "",
       "address": "동대문구 회기동"
     }
   }
