@@ -93,8 +93,8 @@
   "pageInfo": {
     "currentPage": 1,
     "lastPage": 5,
-    "countPerPage": 10,
-    "totalSize": 50
+    "countPerPage": 3,
+    "totalSize": 15
   },
   "articles": [
     {
@@ -161,10 +161,10 @@
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
       "likeCounts": 32,
-	    "liked": false
+      "liked": false
     },
     {
-      "id": 1,
+      "id": 3,
       "author": {
         "id": 1,
         "email": "awesomeo184@gmail.com",
@@ -194,7 +194,7 @@
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
       "likeCounts": 32,
-	    "liked": false
+      "liked": false
     }
   ]
 }
