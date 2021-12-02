@@ -17,7 +17,7 @@
       "email": "awesomeo184@gmail.com",
       "appleLevel": 1
       "username": "awesomeo184",
-      "profileImage": "profile_image.jpg",
+      "profileImage": "profile_image_url",
       "address": "동대문구 회기동"
     }
   }
@@ -35,7 +35,7 @@
     "email": "awesomeo184@gmail.com",
     "appleLevel": 1
     "nickname": "awesomeo184",
-    "profileImage": "profile_image.jpg",
+    "profileImage": "profile_image_url",
     "address": "동대문구 회기동"
   }
 }
