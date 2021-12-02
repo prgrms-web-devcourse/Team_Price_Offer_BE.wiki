@@ -1,23 +1,32 @@
 ## Request
 
-### Header
-- Content-Type: application/json
+no need
+
+
 
 ## Response
 
 ### Header
-- Content-Type: application/json
+
+- token: jwt.token.here
 
 ### Body
 
-#### 구조
-|변수|타입|설명|
-|--|--|--|
-|statusCode|INTEGER|상태코드|
-|message|STRING|상태메시지|
-|data|-|응답 데이터|
+User
 
-#### 예시
-|statusCode|message|
-|--|--|
-|200|"Success"|
+```json
+{
+  "code": 200,
+  "message": "Success",
+  "data": {
+    "member": {
+      "id": 1,
+      "token": "jwt.token.here",
+      "email": null,
+      "username": "kakao_nickname",
+      "profile_image": "kakao_profile.jpg",
+      "address": null
+    }
+  }
+}
+```
