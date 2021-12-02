@@ -29,8 +29,8 @@
 |POST|/articles|[게시글 작성](./게시글_작성)|O|
 |GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X|
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|
-|GET|/articles/{articleId}/offers|[한 게시물에 대한 거래제안 조회](./한_게시물에_대한_거래제안_조회)|X|
-|GET|/articles/{articleId}/imageUrls|[한 게시글의 이미지 목록 조회](./한_게시글의_이미지_목록_조회)|X|
+|GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|
+|GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지 조회](./단건_게시글_이미지_조회)|X|
 |PATCH|/articles/{articleId}/tradeStatus|[상품 판매 상태 변경](./상품_판매_상태_변경)|O|
 |PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)|O|
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|O|
