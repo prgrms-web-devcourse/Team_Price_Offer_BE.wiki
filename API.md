@@ -56,3 +56,18 @@
 |GET|/search/articles/{query}|[키워드 검색(페이징)](./키워드_검색(페이징))||
 |GET|/search/articles?minprice={minprice}&maxprice={maxprice}|[가격범위 검색(페이징)](./가격범위_검색(페이징))||
 |GET|/search/articles/categories/{categoryId}|[카테고리 검색(페이징)](./카테고리_검색(페이징))||
+
+# Response Format
+
+`Member`
+```json
+{
+  "id": 1,
+  "token": "jwt.token.here",
+  "email": "awesomeo184@gmail.com",
+  "appleLevel": 1
+  "username": "awesomeo184",
+  "profile_image": "profile_image.jpg",
+  "address": "동대문구 회기동"
+}
+```
