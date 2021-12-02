@@ -78,7 +78,7 @@
     "createdDate": "2021-12-02 19:19:18",
     "modifiedDate": null,
     "likeCounts": 32,
-    liked": false
+    "liked": false
   }
 }
 ```
