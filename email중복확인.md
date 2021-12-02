@@ -20,7 +20,7 @@ no need
 {
   "code": 400,
   "message": "사용할 수 없는 이메일 입니다.",
-  "data": ""
+  "data": null
   }
 }
 
