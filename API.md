@@ -47,9 +47,9 @@
 ## 쪽지
 |HTTP 메소드|URI|설명|
 |--|--|--|
-|POST|/messages?memberId={memberId}&articleId={articlId}|[특정 사용자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)|
-|GET|/messages?memberId={memberId}&articleId={articlId}|[특정 사용자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))|
-|DELETE|/messages?memberId={memberId}&articleId={articlId}|[특정 사용자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|
+|POST|/messages?memberId={memberId}&articleId={articleId}|[특정 사용자에게 쪽지보내기](./특정_사용자에게_쪽지보내기)|
+|GET|/messages?memberId={memberId}&articleId={articleId}|[특정 사용자와의 쪽지 조회(페이징)](./특정_사용자와의_쪽지_조회(페이징))|
+|DELETE|/messages?memberId={memberId}&articleId={articleId}|[특정 사용자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|
 |GET|/messages|[내가보낸 모든 쪽지 목록 조회](./내가보낸_모든_쪽지_목록_조회)|
 
 ## 검색
