@@ -22,10 +22,10 @@ User
     "member": {
       "id": 1,
       "token": "jwt.token.here",
-      "email": null,
-      "username": "kakao_nickname",
+      "email": "kakao_unique_profile_id",
+      "nickname": "kakao_nickname",
       "profile_image": "kakao_profile.jpg",
-      "address": null
+      "address": ""
     }
   }
 }
