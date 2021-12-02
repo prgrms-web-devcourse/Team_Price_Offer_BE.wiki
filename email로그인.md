@@ -21,22 +21,5 @@
 
 ### Body
 
-User
-
-```json
-{
-  "code": 200,
-  "message": "Success",
-  "data": {
-    "member": {
-      "id": 1,
-      "token": "jwt.token.here",
-      "email": "awesomeo184@gmail.com",
-      "nickname": "awesomeo184",
-      "profile_image": "",
-      "address": "동대문구 회기동"
-    }
-  }
-}
-```
+returns [Member](./Response_Format#Member)
 
