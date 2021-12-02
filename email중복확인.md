@@ -18,9 +18,10 @@ no need
 
 ```json
 {
-  "code": 400,
-  "message": "사용할 수 없는 이메일 입니다.",
-  "data": ""
+  {
+    "code": 400,
+    "message": "사용할 수 없는 이메일 입니다.",
+    "data": ""
   }
 }
 
