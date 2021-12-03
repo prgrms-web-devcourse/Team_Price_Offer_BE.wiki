@@ -39,7 +39,7 @@
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O||
 |PATCH|/articles/{articleId}/offers/{offerId}|[가격채택](./가격채택)|PATCH?||
-|GET|/articles?categoryId={categoryId}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|논의||
+|GET|/articles?categoryId={categoryId}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|논의|논의예정123123123123|
 |GET|/articles/hot|[실시간 인기 게시글 조회(페이징)](./실시간_인기_게시글_조회(페이징))|논의||
 
 ## 쪽지
