@@ -390,8 +390,7 @@
 # ArticleImageUrls
 
 ```json
-{
-    "id" : 12345,     
+{   
     "imageUrls" : [
         "http/~~~~~",
         "http/~~~~~",
