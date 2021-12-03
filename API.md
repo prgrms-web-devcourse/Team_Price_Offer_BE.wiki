@@ -24,24 +24,23 @@
 |GET|/members/{memberId}/profiles/reviews|[사용자 거래후기 조회](./사용자_거래후기_조회)|논의|
 
 ## 게시글
-|HTTP 메소드|URI|설명|인증여부|
-|--|--|--|--|
-|POST|/articles|[게시글 작성](./게시글_작성)|O|
-|GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X|
-|GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|
-|GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|
-|GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지 조회](./단건_게시글_이미지_조회)|X|
-|PATCH|/articles/{articleId}/tradeStatus|[상품 판매 상태 변경](./상품_판매_상태_변경)|O|
-|PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)|O|
-|DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|O|
-|GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)|X|
-|PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O|
-|POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O|
-|POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O|
-|PATCH|/articles/{articleId}/offers/{offerId}|[가격채택](./가격채택)|PATCH?|
-|GET|/articles?categoryId={categoryId}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|논의|
-|GET|/articles/hot|[실시간 인기 게시글 조회(페이징)](./실시간_인기_게시글_조회(페이징))|논의|
-
+|HTTP 메소드|URI|설명|인증여부|기타|
+|--|--|--|--|--|
+|POST|/articles|[게시글 작성](./게시글_작성)|O||
+|GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X||
+|GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X||
+|GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X||
+|GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지 조회](./단건_게시글_이미지_조회)|X||
+|PATCH|/articles/{articleId}/tradeStatus|[상품 판매 상태 변경](./상품_판매_상태_변경)|O||
+|PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)|O||
+|DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|O||
+|GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)|X||
+|PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O||
+|POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
+|POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O||
+|PATCH|/articles/{articleId}/offers/{offerId}|[가격채택](./가격채택)|PATCH?||
+|GET|/articles?categoryId={categoryId}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|논의||
+|GET|/articles/hot|[실시간 인기 게시글 조회(페이징)](./실시간_인기_게시글_조회(페이징))|논의||
 
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|
