@@ -2,12 +2,9 @@
 
 ### Header
 - Content-Type: application/json
-- Authorization: {type} {credentials}
 
 ### Body
-|변수|타입|설명|
-|--|--|--|
-|-|-|-|
+- no needed
 
 ## Response
 
@@ -15,13 +12,7 @@
 - Content-Type: application/json
 
 ### Body
-
-#### 구조
-|변수|타입|설명|
-|--|--|--|
-|statusCode|INTEGER|상태코드|
-|message|STRING|상태메시지|
-|data|-|응답 데이터|
+returns [Offers](./Response_Format#Offers)
 
 #### 예시
 |statusCode|message|
