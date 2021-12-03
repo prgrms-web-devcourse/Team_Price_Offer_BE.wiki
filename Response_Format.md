@@ -484,7 +484,7 @@
 }
 ```
 
-# Mails
+# AllMail
 
 ```json
 {
@@ -495,23 +495,53 @@
     "totalSize": 15
   },
    "to" : {
-      "mail" : [
+      "mails" : [
         { 
           "content" : "안녕하세요",
-          "created_at" : "2021-12-01 15:33"
+          "created_date" : "YYYY-MM-DD HH:MM:SS"
         }, 
       ]     
    }
    "from" : {
-      "userName" : "건희",
-      "mail" : [
+      "userName" : "받는 사람 닉네임",
+      "mails" : [
         { 
           "content" : "안녕하세요",
-          "created_at" : "2021-12-01 15:33"
+          "created_date" : "YYYY-MM-DD HH:MM:SS"
         }, 
       ]
-   
    }
+  "productName" : "상품 이름",
+  "productImage" : "http://s3",
+  "offerPrice" : "해당 제품 제안 가격"
+}
+
+```
+
+# MailBox
+
+```json
+{
+  "pageInfo": {
+    "currentPage": 1,
+    "lastPage": 5,
+    "countPerPage": 3,
+    "totalSize": 15
+  },
+  "myNickName" : "본인 닉네임"
+  "mailBoxes" : [
+    "box" : {
+      "from" : {
+        "userNickName" : "스펜서",
+        "profileImage : "https://s3",
+        "address" : "서울시 강남구"
+      }
+      "productImage" : "https://s3",
+      "mail" : {
+        "content" : "팔렸습니다",
+        "created_date" : "YYYY-MM-DD HH:MM:SS"
+    }
+  ]
 }
 
 ```
