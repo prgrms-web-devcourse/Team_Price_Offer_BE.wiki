@@ -386,3 +386,16 @@
     "createdDate": "2021-12-02 19:19:18"
 }
 ```
+
+# ArticleImages
+
+```json
+{
+    "id" : 12345,     
+    "imageUrls" : [
+        "http/~~~~~",
+        "http/~~~~~",
+        "http/~~~~~"
+    ],
+}
+```
