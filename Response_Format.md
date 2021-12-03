@@ -399,7 +399,7 @@
 }
 ```
 
-# AllCategories
+# Categories
 
 ```json
 {
