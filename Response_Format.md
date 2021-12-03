@@ -218,6 +218,45 @@
 }
 ```
 
+# Offers
+
+```json
+{
+  "pageInfo": {
+    "currentPage": 0,
+    "lastPage": 6,
+    "countPerPage": 5,
+    "totalSize": 29
+  },
+  "offers" : [
+       {
+          "id": 23,
+          "offerer": {
+              "id": 1,
+              "nickname": "awesomeo184",
+              "address": "동대문구 회기동"
+           },
+           "articleId": 2,
+           "price": 1500,
+           "createdDate": "2021-12-02 19:19:18",
+           "isSelected": false
+       },
+       {
+           "id": 24,
+           "offerer": {
+              "id": 2,
+              "nickname": "awesomeo184",
+              "address": "동대문구 회기동"
+           },
+           "articleId": 2,
+           "price": 1700,
+           "createdDate": "2021-12-03 19:19:18",
+           "isSelected": true
+       }
+   ]
+}
+```
+
 # Review
 
 ```json
