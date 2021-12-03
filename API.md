@@ -52,6 +52,4 @@
 ## 검색
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|GET|/search/articles/{query}|[키워드 검색(페이징)](./키워드_검색(페이징))|X||
-|GET|/search/articles?minprice={minprice}&maxprice={maxprice}|[가격범위 검색(페이징)](./가격범위_검색(페이징))|X||
-|GET|/search/articles/categories/{categoryId}|[카테고리 검색(페이징)](./카테고리_검색(페이징))|X||
+|GET|/search/articles?{query}|[키워드 검색(필터링)](./키워드_검색(필터링))|O||
