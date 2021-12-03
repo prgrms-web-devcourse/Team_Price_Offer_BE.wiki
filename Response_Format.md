@@ -488,6 +488,12 @@
 
 ```json
 {
+  "pageInfo": {
+    "currentPage": 1,
+    "lastPage": 5,
+    "countPerPage": 3,
+    "totalSize": 15
+  },
    "to" : {
       "mail" : [
         { 
