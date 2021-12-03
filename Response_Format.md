@@ -335,9 +335,6 @@
 
 # ArticleCreateResponse
 
-```
-
-# Offer
 
 ```json
 {
