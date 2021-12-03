@@ -17,7 +17,7 @@
 |--|--|--|--|--|
 |PUT|/members/me|[개인정보 수정](./개인정보_수정)|O||
 |GET|/members/me|[개인정보 조회](./개인정보_조회)|O||
-|PATCH|/members/profiles/imageUrls|[프로필 이미지 수정](./프로필_이미지_수정)|논의||
+|PATCH|/members/profiles/imageUrls|[프로필 이미지 수정](./프로필_이미지_수정)|O|구현하는 사람이 결정|
 |GET|/members/{memberId}/profiles/articles/buys|[사용자가 구매한 게시글 조회(페이징)](.사용자가_구매한_게시글_조회(페이징))|X||
 |GET|/members/{memberId}/profiles/articles/sells|[사용자가 판매한 게시글 조회(페이징)](.사용자가_판매한_게시글_조회(페이징))|X||
 |GET|/members/{memberId}/profiles/articles/likes|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O||
