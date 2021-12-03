@@ -19,8 +19,8 @@
 |GET|/members/me|[개인정보 조회](./개인정보_조회)|O||
 |PATCH|/members/profiles/imageUrls|[프로필 이미지 수정](./프로필_이미지_수정)|O|구현하는 사람이 결정|
 |GET|/members/{memberId}/profiles/articles/buys|[사용자가 구매한 게시글 조회(페이징)](.사용자가_구매한_게시글_조회(페이징))|X|삭제 예정|
-|GET|/members/{memberId}/profiles/articles/sells|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
-|GET|/members/{memberId}/profiles/articles/sells|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
+|GET|/members/{memberId}/profiles/articles/completed|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
+|GET|/members/{memberId}/profiles/articles/trading|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
 |GET|/members/{memberId}/profiles/articles/likes|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O||
 |GET|/members/{memberId}/profiles/reviews/buys|[구매 후기 조회(페이징)](./구매_후기_조회)|X||
 |GET|/members/{memberId}/profiles/reviews/sells|[판매 후기 조회(페이징)](./판매_후기_조회)|X||
