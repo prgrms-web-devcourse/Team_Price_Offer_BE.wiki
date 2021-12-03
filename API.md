@@ -40,7 +40,7 @@
 |PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O||
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O||
-|PATCH|/articles/{articleId}/offers/{offerId}|[가격채택](./가격채택)|PATCH?|보류|
+|PATCH|/articles//offers/{offerId}|[가격채택](./가격채택)|||
 |GET|/articles?categoryId={categoryId}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|X||
 
 ## 쪽지
