@@ -387,7 +387,7 @@
 }
 ```
 
-# ArticleImages
+# ArticleImageUrls
 
 ```json
 {
