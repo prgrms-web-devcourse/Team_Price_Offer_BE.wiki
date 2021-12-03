@@ -494,25 +494,16 @@
     "countPerPage": 3,
     "totalSize": 15
   },
-   "to" : {
-      "mails" : [
-        { 
-          "content" : "안녕하세요",
-          "created_date" : "YYYY-MM-DD HH:MM:SS"
-        }, 
-      ]     
-   }
-   "from" : {
-      "userName" : "받는 사람 닉네임",
-      "mails" : [
-        { 
-          "content" : "안녕하세요",
-          "created_date" : "YYYY-MM-DD HH:MM:SS"
-        }, 
-      ]
-   }
+  "mails" : [
+    {
+      "content" : "쪽지 내용",
+      "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
+      "createdDate" : "YYYY-MM-DD HH:MM:SS"
+    }, 
+  ]
+  "userProfileImage" : "http://s3.amazon.  : 상대 프로필 이미지 url"
   "productName" : "상품 이름",
-  "productImage" : "http://s3",
+  "productImage" : "http://s3.amazon.",
   "offerPrice" : "해당 제품 제안 가격"
 }
 
@@ -530,13 +521,13 @@
   },
   "myNickName" : "본인 닉네임"
   "mailBoxes" : [
-    "box" : {
+    "mailBox" : {
       "from" : {
         "userNickName" : "스펜서",
-        "profileImage : "https://s3",
+        "userProfileImage : "https://s3.amazon : 상대 프로필 이미지",
         "address" : "서울시 강남구"
       }
-      "productImage" : "https://s3",
+      "productImage" : "https://s3.amazon",
       "mail" : {
         "content" : "팔렸습니다",
         "created_date" : "YYYY-MM-DD HH:MM:SS"
