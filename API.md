@@ -2,14 +2,14 @@
 ### base URI : /api/v1
 
 ## 인증 인가
-|HTTP 메소드|URI|설명|인증여부|
-|--|--|--|--|
-|POST|/members|[회원가입](./회원가입)|X|
-|POST|/members/login|[email로그인](./email로그인)|X|
-|POST|/members//login/oauth2/code/kakao|[social로그인](./social로그인)|X|
-|GET|/members?email={email}|[email중복확인](./email중복확인)|X|
-|POST|/members/logout|[로그아웃](./로그아웃)|O|
-|DELETE|/members|[회원탈퇴](./회원탈퇴)|O|
+|HTTP 메소드|URI|설명|인증여부|기타|
+|--|--|--|--|--|
+|POST|/members|[회원가입](./회원가입)|X||
+|POST|/members/login|[email로그인](./email로그인)|X||
+|POST|/members//login/oauth2/code/kakao|[social로그인](./social로그인)|X||
+|GET|/members?email={email}|[email중복확인](./email중복확인)|X||
+|POST|/members/logout|[로그아웃](./로그아웃)|O||
+|DELETE|/members|[회원탈퇴](./회원탈퇴)|O||
 
 
 ## 사용자
