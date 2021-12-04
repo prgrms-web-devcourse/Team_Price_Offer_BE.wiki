@@ -527,11 +527,12 @@
         "userProfileImage : "https://s3.amazon : 상대 프로필 이미지",
         "address" : "서울시 강남구"
       }
-      "productImage" : "https://s3.amazon",
+      "productImage" : "https://s3.amazon : 상품 대표 이미지",
       "mail" : {
         "content" : "팔렸습니다",
         "created_date" : "YYYY-MM-DD HH:MM:SS"
-    }
+      }
+    },
   ]
 }
 
