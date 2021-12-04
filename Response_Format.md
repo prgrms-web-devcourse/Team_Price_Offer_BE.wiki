@@ -494,12 +494,17 @@
     "countPerPage": 3,
     "totalSize": 15
   },
-  "mails" : [
+  "messages" : [
     {
       "content" : "쪽지 내용",
       "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
       "createdDate" : "YYYY-MM-DD HH:MM:SS"
     }, 
+    {
+      "content" : "쪽지 내용",
+      "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
+      "createdDate" : "YYYY-MM-DD HH:MM:SS"
+    }
   ]
   "userProfileImage" : "http://s3.amazon.  : 상대 프로필 이미지 url"
   "productName" : "상품 이름",
@@ -520,19 +525,31 @@
     "totalSize": 15
   },
   "myNickName" : "본인 닉네임"
-  "mailBoxes" : [
-    "mailBox" : {
+  "messageBoxes" : [
+    {
       "userInfo" : {
-        "userNickName" : "스펜서",
+        "userNickName" : "상대방 닉네임",
         "userProfileImage" : "https://s3.amazon : 상대 프로필 이미지",
-        "address" : "서울시 강남구"
+        "address" : "상대방 주소"
       },
-      "productImage" : "https://s3.amazon : 상품 대표 이미지",
-      "mail" : {
+      "productImage" : "https://s3.amazon : 상품 대표 이미지 url",
+      "message" : {
         "content" : "팔렸습니다",
         "created_date" : "YYYY-MM-DD HH:MM:SS"
       }
     },
+    {
+      "userInfo" : {
+        "userNickName" : "상대방 닉네임",
+        "userProfileImage" : "https://s3.amazon : 상대 프로필 이미지",
+        "address" : "상대방 주소"
+      },
+      "productImage" : "https://s3.amazon : 상품 대표 이미지 url",
+      "message" : {
+        "content" : "팔렸습니다",
+        "created_date" : "YYYY-MM-DD HH:MM:SS"
+      }
+    }
   ]
 }
 
