@@ -484,7 +484,7 @@
 }
 ```
 
-# AllMail
+# AllMessage
 
 ```json
 {
@@ -514,7 +514,7 @@
 
 ```
 
-# MailBox
+# MessageBox
 
 ```json
 {
