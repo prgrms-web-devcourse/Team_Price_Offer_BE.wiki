@@ -4,3 +4,6 @@
 
 ### API 명세서
 - [API docs](./API)
+
+### DB 생성 SQL
+- [DB 생성 SQL](./db_creation_sql)
