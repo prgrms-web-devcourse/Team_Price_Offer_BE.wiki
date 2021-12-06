@@ -50,7 +50,14 @@
 |GET|/messages/article/{articleId}|[특정 상품 판매자와의 쪽지 조회(페이징)](./특정_상품_거래대상자와의_쪽지_조회(페이징))|O||
 |DELETE|/messages/article/{articleId}|[특정 상품 판매자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|O||
 |GET|/messages|[나의 쪽지함 조회(페이징)](./나의_쪽지함_조회(페이징))|O||
+
 ## 검색
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
 |GET|/search/articles?{query}|[키워드 검색(필터링)](./키워드_검색(필터링))|X||
+
+## 이미지 URL 변환
+|HTTP 메소드|URI|설명|인증여부|기타|
+|--|--|--|--|--|
+|POST|/articles/imageUrls|[상품 이미지 -> URL 변환](./상품이미지URL변환)|X||
+|POST|/members/imageUrls|[사용자 프로필 이미지 -> URL 변환](./사용자프로필이미지URL변환)|X||
