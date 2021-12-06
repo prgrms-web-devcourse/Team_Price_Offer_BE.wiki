@@ -519,7 +519,6 @@
     "countPerPage": 3,
     "totalSize": 15
   },
-  "myNickName" : "본인 닉네임"
   "messageBox" : [
     {
       "userInfo" : {
