@@ -525,7 +525,7 @@
     "totalSize": 15
   },
   "myNickName" : "본인 닉네임"
-  "messageBoxes" : [
+  "messageBox" : [
     {
       "userInfo" : {
         "userNickName" : "상대방 닉네임",
