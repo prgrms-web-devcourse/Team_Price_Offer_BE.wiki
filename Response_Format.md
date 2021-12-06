@@ -388,9 +388,21 @@
 ```json
 {   
     "imageUrls" : [
-        "http/~~~~~",
-        "http/~~~~~",
-        "http/~~~~~"
+        "http://~~~~~",
+        "http://~~~~~",
+        "http://~~~~~"
+    ]
+}
+```
+
+# ImageUrls
+
+```json
+{   
+    "imageUrls" : [
+        "http://~~~~~",
+        "http://~~~~~",
+        "http://~~~~~"
     ]
 }
 ```
