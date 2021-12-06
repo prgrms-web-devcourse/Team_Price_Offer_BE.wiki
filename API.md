@@ -31,9 +31,8 @@
 |GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X||
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X||
 |GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X||
-|GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지 조회](./단건_게시글_이미지_조회)|X||
+|GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지 전체 조회](./단건_게시글_이미지_조회)|X||
 |PATCH|/articles/{articleId}/tradeStatus|[상품 판매 상태 변경](./상품_판매_상태_변경)|O||
-|PUT|/articles/{articleId}|[게시글 수정](./게시글_수정)|O|보류(구현자가 하기)|
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|O||
 |GET|/articles/categories|[모든 카테고리 목록 조회](./모든_카테고리_목록_조회)|X||
 |PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O||
