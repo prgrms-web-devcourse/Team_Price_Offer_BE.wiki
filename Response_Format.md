@@ -351,6 +351,14 @@
 }
 ```
 
+# ImageUrl
+
+```json
+{   
+    "imageUrls" : "http://~~~~~"
+}
+```
+
 # Categories
 
 ```json
