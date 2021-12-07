@@ -76,8 +76,9 @@
     "mainImageUrl": "main_image_url",
     "createdDate": "2021-12-02 19:19:18",
     "modifiedDate": null,
-    "likeCounts": 32,
-    "liked": false
+    "likeCount": 32,
+    "liked": false,
+    "viewCount" : 3
   }
 }
 ```
@@ -126,8 +127,9 @@
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "likeCounts": 32,
-      "liked": false
+      "likeCount": 32,
+      "liked": false,
+      "viewCount" : 3
     },
     {
       "id": 2,
@@ -136,7 +138,7 @@
         "email": "awesomeo184@gmail.com",
         "appleLevel": 1
         "nickname": "awesomeo184",
-        "profileImage": "profile_image_url",
+        "profileImageUrl": "profile_image_url",
         "address": "동대문구 회기동"
       },
       "title": "article_title2",
@@ -159,8 +161,9 @@
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "likeCounts": 32,
-      "liked": false
+      "likeCount": 32,
+      "liked": false,
+      "viewCount" : 3
     },
     {
       "id": 3,
@@ -169,7 +172,7 @@
         "email": "awesomeo184@gmail.com",
         "appleLevel": 1
         "nickname": "awesomeo184",
-        "profileImage": "profile_image_url",
+        "profileImageUrl": "profile_image_url",
         "address": "동대문구 회기동"
       },
       "title": "article_title3",
@@ -192,8 +195,9 @@
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "likeCounts": 32,
-      "liked": false
+      "likeCount": 32,
+      "liked": false,
+      "viewCount" : 3
     }
   ]
 }
