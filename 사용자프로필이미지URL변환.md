@@ -7,7 +7,7 @@
 
 | 변수              | 타입   | 설명          |비고|
 | ----------------- | ------ | ------------- |--|
-| images          | MultipartFile: list |  이미지 파일 리스트 ||
+| image          | MultipartFile |  프로필 이미지 파일 ||
 
 ## Response
 
@@ -15,7 +15,7 @@
 - Content-Type: application/json
 
 ### Body
-returns [ImageUrls](./Response_Format#ImageUrls)
+returns [ImageUrl](./Response_Format#ImageUrl)
 
 #### 응답코드 (미정)
 |statusCode|message|
