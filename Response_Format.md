@@ -99,106 +99,46 @@
   "articles": [
     {
       "id": 1,
-      "author": {
-        "id": 1,
-        "email": "awesomeo184@gmail.com",
-        "appleLevel": 1
-        "nickname": "awesomeo184",
-        "profileImageUrl": "profile_image_url",
-        "address": "동대문구 회기동"
-      },
       "title": "article_title1",
-      "content": "article_content",
-      "category": {
-        "code": 1,
-        "name": "인기매물"
-      },
       "tradeStatus": {
         "code": 2,
         "name": "예약중"
       },
       "tradeArea": "동대문구 회기동",
-      "tradeMethod": {
-        "code": 2,
-        "name": "직거래"
-      },
-      "quantity": 1,
       "price": 20000,
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "likeCount": 32,
-      "liked": false,
-      "viewCount" : 3
+      "liked": false
     },
     {
       "id": 2,
-      "author": {
-        "id": 1,
-        "email": "awesomeo184@gmail.com",
-        "appleLevel": 1
-        "nickname": "awesomeo184",
-        "profileImageUrl": "profile_image_url",
-        "address": "동대문구 회기동"
-      },
-      "title": "article_title2",
-      "content": "article_content",
-      "category": {
-        "code": 1,
-        "name": "인기매물"
-      },
+      "title": "article_title1",
       "tradeStatus": {
         "code": 2,
         "name": "예약중"
       },
       "tradeArea": "동대문구 회기동",
-      "tradeMethod": {
-        "code": 2,
-        "name": "직거래"
-      },
-      "quantity": 1,
       "price": 20000,
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "likeCount": 32,
-      "liked": false,
-      "viewCount" : 3
+      "liked": false
     },
     {
-      "id": 3,
-      "author": {
-        "id": 1,
-        "email": "awesomeo184@gmail.com",
-        "appleLevel": 1
-        "nickname": "awesomeo184",
-        "profileImageUrl": "profile_image_url",
-        "address": "동대문구 회기동"
-      },
-      "title": "article_title3",
-      "content": "article_content",
-      "category": {
-        "code": 1,
-        "name": "인기매물"
-      },
+      "id": 1,
+      "title": "article_title1",
       "tradeStatus": {
         "code": 2,
         "name": "예약중"
       },
       "tradeArea": "동대문구 회기동",
-      "tradeMethod": {
-        "code": 2,
-        "name": "직거래"
-      },
-      "quantity": 1,
       "price": 20000,
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "likeCount": 32,
-      "liked": false,
-      "viewCount" : 3
-    }
+      "liked": false
+    },
   ]
 }
 ```
