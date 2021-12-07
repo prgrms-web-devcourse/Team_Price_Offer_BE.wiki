@@ -17,7 +17,6 @@
 |--|--|--|--|--|
 |PUT|/members/me|[개인정보 수정](./개인정보_수정)|O||
 |GET|/members/me|[개인정보 조회](./개인정보_조회)|O||
-|GET|/members/{memberId}/profiles/articles/buys|[사용자가 구매한 게시글 조회(페이징)](.사용자가_구매한_게시글_조회(페이징))|X|삭제 예정|
 |GET|/members/{memberId}/profiles/articles/trading|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
 |GET|/members/{memberId}/profiles/articles/completed|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
 |GET|/members/{memberId}/profiles/articles/likes|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O||
