@@ -53,7 +53,7 @@
       "email": "awesomeo184@gmail.com",
       "appleLevel": 1
       "nickname": "awesomeo184",
-      "profileImage": "profile_image_url",
+      "profileImageUrl": "profile_image_url",
       "address": "동대문구 회기동"
     },
     "title": "article_title",
@@ -103,7 +103,7 @@
         "email": "awesomeo184@gmail.com",
         "appleLevel": 1
         "nickname": "awesomeo184",
-        "profileImage": "profile_image_url",
+        "profileImageUrl": "profile_image_url",
         "address": "동대문구 회기동"
       },
       "title": "article_title1",
