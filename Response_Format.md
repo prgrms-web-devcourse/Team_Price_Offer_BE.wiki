@@ -77,7 +77,7 @@
     "createdDate": "2021-12-02 19:19:18",
     "modifiedDate": null,
     "likeCount": 32,
-    "liked": false,
+    "isLiked": false,
     "viewCount" : 3
   }
 }
@@ -109,7 +109,7 @@
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "liked": false
+      "isLiked": false
     },
     {
       "id": 2,
@@ -123,7 +123,7 @@
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "liked": false
+      "isLiked": false
     },
     {
       "id": 1,
@@ -137,7 +137,7 @@
       "mainImageUrl": "main_image_url",
       "createdDate": "2021-12-02 19:19:18",
       "modifiedDate": null,
-      "liked": false
+      "isLiked": false
     },
   ]
 }
