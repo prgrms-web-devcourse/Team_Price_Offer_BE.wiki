@@ -15,7 +15,7 @@
 ## 사용자
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|PUT|/members/me|[개인정보 수정](./개인정보_수정)|O||
+|PATCH|/members/me|[개인정보 수정](./개인정보_수정)|O||
 |GET|/members/me|[개인정보 조회](./개인정보_조회)|O||
 |GET|/members/{memberId}/profiles/articles/trading|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
 |GET|/members/{memberId}/profiles/articles/completed|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
