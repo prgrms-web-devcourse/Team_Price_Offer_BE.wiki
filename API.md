@@ -42,9 +42,10 @@
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|POST|/messages/article/{articleId}|[특정 상품의 거래대상자에게 쪽지보내기](./특정_상품의_거래대상자에게-쪽지보내기)|O||
-|GET|/messages/article/{articleId}|[특정 상품 판매자와의 쪽지 조회(페이징)](./특정_상품_거래대상자와의_쪽지_조회(페이징))|O||
-|DELETE|/messages/article/{articleId}|[특정 상품 판매자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|O||
+|POST|/messages/userId/{userId}?articleId={articleId}|[가격 제안자에게 쪽지 전송](./가격_제안자에게_쪽지_전송)|O||
+|POST|/messages/messageRoom/{messageRoomId}|[쪽지 내역이 있는 사용자에게 쪽지 전송](./특정_상품의_거래대상자에게-쪽지보내기)|O||
+|GET|/messages/messageRoom/{messageRoomId}|[특정 상품 판매자와의 쪽지 조회(페이징)](./특정_상품_거래대상자와의_쪽지_조회(페이징))|O||
+|DELETE|/messages/messageRoomId/{messageRoomId}|[특정 상품 판매자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|O||
 |GET|/messages|[나의 쪽지함 조회(페이징)](./나의_쪽지함_조회(페이징))|O||
 
 ## 검색
