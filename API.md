@@ -8,7 +8,6 @@
 |POST|/members/login|[email로그인](./email로그인)|X||
 |POST|/login|[social로그인](./social로그인)|X||
 |GET|/members?email={email}|[email중복확인](./email중복확인)|X||
-|POST|/members/logout|[로그아웃](./로그아웃)|O||
 |DELETE|/members|[회원탈퇴](./회원탈퇴)|O||
 
 
