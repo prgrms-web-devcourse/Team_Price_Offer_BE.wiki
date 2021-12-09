@@ -16,11 +16,14 @@
 |--|--|--|--|--|
 |PATCH|/members/me|[개인정보 수정](./개인정보_수정)|O||
 |GET|/members/me|[개인정보 조회](./개인정보_조회)|O||
-|GET|/members/{memberId}/profiles/articles/trading|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
-|GET|/members/{memberId}/profiles/articles/completed|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
+
+## 찜
 |GET|/members/{memberId}/profiles/articles/likes|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O||
-|GET|/members/{memberId}/profiles/reviews/buys|[구매 후기 조회(페이징)](./구매_후기_조회)|X||
-|GET|/members/{memberId}/profiles/reviews/sells|[판매 후기 조회(페이징)](./판매_후기_조회)|X||
+
+## 리뷰
+
+|GET|/reviews?memberId={memberId}&status=buy|[구매 후기 조회(페이징)](./구매_후기_조회)|X||
+|GET|/reviews?memberId={memberId}&status=sell|[판매 후기 조회(페이징)](./판매_후기_조회)|X||
 
 ## 게시글
 |HTTP 메소드|URI|설명|인증여부|기타|
@@ -38,6 +41,8 @@
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O||
 |PATCH|/articles/offers/{offerId}|[가격채택](./가격채택)|O||
 |GET|/articles?categoryId={categoryId}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|X||
+|GET|/articles?memberId={memberId}&status=trading|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
+|GET|/articles?memberId={memberId}&status=completed|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
 
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|기타|
