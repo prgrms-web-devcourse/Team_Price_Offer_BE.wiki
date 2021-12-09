@@ -18,10 +18,13 @@
 |GET|/members/me|[개인정보 조회](./개인정보_조회)|O||
 
 ## 찜
+|HTTP 메소드|URI|설명|인증여부|기타|
+|--|--|--|--|--|
 |GET|/members/{memberId}/profiles/articles/likes|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O||
 
 ## 리뷰
-
+|HTTP 메소드|URI|설명|인증여부|기타|
+|--|--|--|--|--|
 |GET|/reviews?memberId={memberId}&status=buy|[구매 후기 조회(페이징)](./구매_후기_조회)|X||
 |GET|/reviews?memberId={memberId}&status=sell|[판매 후기 조회(페이징)](./판매_후기_조회)|X||
 
