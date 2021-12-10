@@ -359,7 +359,7 @@
 }
 ```
 
-# Categories
+# Infos
 
 ```json
 {
@@ -440,7 +440,17 @@
         "code": 19,
         "name": "삽니다"
       }
-  ]
+  ],
+  "productStatus": [
+      {
+        "code": 2,
+        "name": "새상품"
+      },
+      {
+        "code": 4,
+        "name": "중고상품"
+      }
+   ]
 }
 ```
 
