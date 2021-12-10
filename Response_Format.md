@@ -450,6 +450,34 @@
         "code": 4,
         "name": "중고상품"
       }
+   ],
+  "tradeMethod": [
+      {
+        "code": 2,
+        "name": "직거래"
+      },
+      {
+        "code": 4,
+        "name": "택배거래"
+      },
+      {
+        "code": 8,
+        "name": "상관없음"
+      }
+   ],
+  "tradeStatus": [
+      {
+        "code": 2,
+        "name": "예약중"
+      },
+      {
+        "code": 4,
+        "name": "판매중"
+      },
+      {
+        "code": 8,
+        "name": "거래완료"
+      }
    ]
 }
 ```
