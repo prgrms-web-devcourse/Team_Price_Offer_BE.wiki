@@ -155,12 +155,14 @@
 ```json
 {
   "pageInfo": {
-    "currentPage": 0,
-    "lastPage": 6,
-    "countPerPage": 5,
-    "totalSize": 29
-  },
-  "offers" : [
+       "currentPageNumber": 1,
+       "lastPageNumber": 1,
+       "sizePerPage": 2,
+       "totalElementCount": 2,
+       "firstPage": true,
+       "lastPage": true
+   },
+  "elements" : [
        {
           "id": 23,
           "offerer": {
