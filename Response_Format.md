@@ -313,9 +313,9 @@
 
 ```json
 {
-    "id" : 12345,     
-    "createdDate": "2021-12-02 19:19:18",
-    "modifiedDate": "2021-12-02 19:19:18"
+        "articleId": 2,
+        "createdDate": "2021-12-10T14:53:49",
+        "modifiedDate": "2021-12-10T14:53:49"
 }
 ```
 
