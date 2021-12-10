@@ -75,9 +75,9 @@
             "mainImageUrl": "http://naver.com",
             "createdDate": "2021-12-10T15:01:30",
             "modifiedDate": "2021-12-10T15:01:30",
-            "likeCounts": 0,
+            "likeCount": 0,
             "viewCount": 1,
-            "liked": false
+            "isLiked": false
        
 }
 ```
@@ -102,7 +102,7 @@
                 },
                 "createdDate": "2021-12-10T14:25:30",
                 "modifiedDate": "2021-12-10T14:25:30",
-                "liked": false
+                "isLiked": false
             },
             {
                 "id": 2,
@@ -116,7 +116,7 @@
                 },
                 "createdDate": "2021-12-10T14:23:53",
                 "modifiedDate": "2021-12-10T14:23:53",
-                "liked": false
+                "isLiked": false
             }
         ],
         "pageInfo": {
@@ -124,8 +124,8 @@
             "lastPageNumber": 1,
             "sizePerPage": 2,
             "totalElementCount": 2,
-            "firstPage": true,
-            "lastPage": true
+            "isFirstPage": true,
+            "isLastPage": true
         }
 }
 ```
@@ -184,8 +184,8 @@
        "lastPageNumber": 1,
        "sizePerPage": 2,
        "totalElementCount": 2,
-       "firstPage": true,
-       "lastPage": true
+       "isFirstPage": true,
+       "isLastPage": true
    }
 }
 ```
