@@ -1,6 +1,17 @@
 ## Request
 
-* param을 설정하지 않을 경우 가격내림차순정렬
+* param을 설정하지 않을 경우 가격 내림차순 정렬
+
+query parameter for paging
+
+* page (1부터 시작)
+* size (default 20)
+* sort (default: price,DESC)
+
+cf. 가능한 sort param
+1) 가격 높은 순 : price,DESC  (default)
+2) 가격 낮은 순 : price,ASC
+3) 시간 최신 순 : createdDate,DESC
 
 ### Header
 - Content-Type: application/json
@@ -20,4 +31,4 @@ returns [Offers](./Response_Format#Offers)
 |statusCode|message|
 |--|--|
 |200|"Success"|
-|500|"알 수 없는 서버 오류가 발생했습니다."|
+|500|"서버에서 내부적으로 에러가 발생했습니다."|
