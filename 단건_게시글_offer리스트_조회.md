@@ -1,5 +1,7 @@
 ## Request
 
+* param을 설정하지 않을 경우 가격내림차순정렬
+
 ### Header
 - Content-Type: application/json
 
