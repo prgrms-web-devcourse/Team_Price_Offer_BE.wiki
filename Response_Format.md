@@ -42,7 +42,7 @@
 
 카카오 로그인의 경우 `email` 필드는 카카오의 고유 회원 식별 아이디로 대체되며 `address` 필드는 빈 값으로 대체됨
 
-# Article
+# Artice
 
 ```json
 {
@@ -52,11 +52,11 @@
                 "email": "string",
                 "appleLevel": 1,
                 "nickname": "123",
-                "profileImageUrl": null,
+                "profileImageUrl": http://naver.com,
                 "address": "string"
             },
-            "title": "string",
-            "content": "string",
+            "title": "제목입니다.",
+            "content": "내용입니다.",
             "category": {
                 "code": 7,
                 "name": "유아도서"
@@ -72,7 +72,7 @@
             },
             "quantity": 5,
             "price": 36500,
-            "mainImageUrl": "string",
+            "mainImageUrl": "http://naver.com",
             "createdDate": "2021-12-10T15:01:30",
             "modifiedDate": "2021-12-10T15:01:30",
             "likeCounts": 0,
