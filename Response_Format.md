@@ -52,7 +52,7 @@
                 "email": "string",
                 "appleLevel": 1,
                 "nickname": "123",
-                "profileImageUrl": http://naver.com,
+                "profileImageUrl": "http://naver.com",
                 "address": "string"
             },
             "title": "제목입니다.",
