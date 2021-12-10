@@ -90,56 +90,44 @@
 
 ```json
 {
-  "pageInfo": {
-    "currentPage": 1,
-    "lastPage": 5,
-    "countPerPage": 3,
-    "totalSize": 15
-  },
-  "articles": [
-    {
-      "id": 1,
-      "title": "article_title1",
-      "tradeStatus": {
-        "code": 2,
-        "name": "예약중"
-      },
-      "tradeArea": "동대문구 회기동",
-      "price": 20000,
-      "mainImageUrl": "main_image_url",
-      "createdDate": "2021-12-02 19:19:18",
-      "modifiedDate": null,
-      "isLiked": false
-    },
-    {
-      "id": 2,
-      "title": "article_title1",
-      "tradeStatus": {
-        "code": 2,
-        "name": "예약중"
-      },
-      "tradeArea": "동대문구 회기동",
-      "price": 20000,
-      "mainImageUrl": "main_image_url",
-      "createdDate": "2021-12-02 19:19:18",
-      "modifiedDate": null,
-      "isLiked": false
-    },
-    {
-      "id": 1,
-      "title": "article_title1",
-      "tradeStatus": {
-        "code": 2,
-        "name": "예약중"
-      },
-      "tradeArea": "동대문구 회기동",
-      "price": 20000,
-      "mainImageUrl": "main_image_url",
-      "createdDate": "2021-12-02 19:19:18",
-      "modifiedDate": null,
-      "isLiked": false
-    },
-  ]
+        "contents": [
+            {
+                "articleId": 4,
+                "mainImageUrl": "string",
+                "title": "string",
+                "price": 36500,
+                "tradeArea": "서울시 강남구",
+                "tradeStatus": {
+                    "code": 4,
+                    "name": "판매중"
+                },
+                "createdDate": "2021-12-10T14:25:30",
+                "modifiedDate": "2021-12-10T14:25:30",
+                "liked": false
+            },
+            {
+                "articleId": 2,
+                "mainImageUrl": "string",
+                "title": "string",
+                "price": 8000,
+                "tradeArea": "서울시 강남구",
+                "tradeStatus": {
+                    "code": 4,
+                    "name": "판매중"
+                },
+                "createdDate": "2021-12-10T14:23:53",
+                "modifiedDate": "2021-12-10T14:23:53",
+                "liked": false
+            }
+        ],
+        "pageInfo": {
+            "currentPageNumber": 1,
+            "lastPageNumber": 1,
+            "sizePerPage": 2,
+            "totalElementCount": 2,
+            "firstPage": true,
+            "lastPage": true
+        }
 }
 ```
 
