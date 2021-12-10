@@ -36,6 +36,7 @@
 |PUT|/articles|[게시글 작성 및 수정](./게시글_작성_및_수정)|O|완료|
 |GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X|완료|
 |GET|/articles?categoryCode={categoryCode}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|X|완료|
+|GET|/articles?tradeStatusCode=4|[판매중인 게시글만 조회(페이징)](./판매중인_게시글만_조회(페이징))|X||
 |GET|/articles?memberId={memberId}&tradeStatusCode={tradeStatusCode}|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
 |GET|/articles?memberId={memberId}&tradeStatusCode={tradeStatusCode}|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|완료|
