@@ -56,14 +56,30 @@
 		"address": "동대문구 회기동" 
 	},
 	"sellingArticleCount": 30,
+	"reviewCount": 60
+}
+
+```
+
+# MyProfile
+
+```json
+
+{
+	"member": {
+		"id": 1,
+		"appleLevel": 1,
+		"nickname": "awesomeo184",
+		"profileImage": "aws.bucket.url",
+		"address": "동대문구 회기동" 
+	},
+	"sellingArticleCount": 30,
 	"likedArticleCount": 60,
 	"offerCount": 60,
 	"reviewCount": 60
 }
 
 ```
-
-
 
 
 
