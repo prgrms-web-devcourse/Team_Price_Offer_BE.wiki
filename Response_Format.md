@@ -42,6 +42,31 @@
 
 카카오 로그인의 경우 `email` 필드는 카카오의 고유 회원 식별 아이디로 대체되며 `address` 필드는 빈 값으로 대체됨
 
+
+# MemberProfile
+
+```json
+
+{
+	"member": {
+		"id": 1,
+		"appleLevel": 1,
+		"nickname": "awesomeo184",
+		"profileImage": "aws.bucket.url",
+		"address": "동대문구 회기동" 
+	},
+	"sellingArticleCount": 30,
+	"likedArticleCount": 60,
+	"offerCount": 60,
+	"reviewCount": 60
+}
+
+```
+
+
+
+
+
 # Artice
 
 ```json
