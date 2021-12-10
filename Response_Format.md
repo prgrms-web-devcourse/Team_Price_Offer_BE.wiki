@@ -583,3 +583,10 @@
 }
 
 ```
+
+# isLiked
+```json
+{
+  "isLiked": true
+}
+```
