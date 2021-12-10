@@ -38,7 +38,7 @@
 |GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지URL 전체 조회](./단건_게시글_이미지_조회)|X||
 |PATCH|/articles/{articleId}/tradeStatus|[상품 판매 상태 변경](./상품_판매_상태_변경)|O||
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|O||
-|GET|/articles/infos|[code-name 형태의 정보 제공](./모든_카테고리_목록_조회)|X||
+|GET|/articles/infos|[code-name 형태의 정보 제공](./code-name_형태의_정보_제공)|X||
 |PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O||
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O||
