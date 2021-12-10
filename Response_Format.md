@@ -154,14 +154,6 @@
 
 ```json
 {
-  "pageInfo": {
-       "currentPageNumber": 1,
-       "lastPageNumber": 1,
-       "sizePerPage": 2,
-       "totalElementCount": 2,
-       "firstPage": true,
-       "lastPage": true
-   },
   "elements" : [
        {
           "id": 23,
@@ -187,7 +179,15 @@
            "createdDate": "2021-12-03 19:19:18",
            "isSelected": true
        }
-   ]
+   ],
+  "pageInfo": {
+       "currentPageNumber": 1,
+       "lastPageNumber": 1,
+       "sizePerPage": 2,
+       "totalElementCount": 2,
+       "firstPage": true,
+       "lastPage": true
+   }
 }
 ```
 
@@ -226,13 +226,7 @@
 
 ```json
 {
-  "pageInfo": {
-    "currentPage": 1,
-    "lastPage": 5,
-    "countPerPage": 3,
-    "totalSize": 15
-  },
-  "reviews": [
+  "elements": [
     {
       "id": 4,
       "reviewer": {
@@ -302,7 +296,15 @@
       "content": "쿨거래 조아요"
       "createdDate": "2021-12-02 19:19:18"
     },
-  ]
+  ],
+  "pageInfo": {
+       "currentPageNumber": 1,
+       "lastPageNumber": 2,
+       "sizePerPage": 3,
+       "totalElementCount": 6,
+       "firstPage": true,
+       "lastPage": false
+   }
 }
 ```
 
