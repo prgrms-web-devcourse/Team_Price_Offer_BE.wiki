@@ -36,6 +36,8 @@
 |PUT|/articles|[게시글 작성 및 수정](./게시글_작성_및_수정)|O|완료|
 |GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X|완료|
 |GET|/articles?categoryCode={categoryCode}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|X|완료|
+|GET|/articles?memberId={memberId}&status=trading|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
+|GET|/articles?memberId={memberId}&status=completed|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|완료|
 |GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|완료|
 |GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지URL 전체 조회](./단건_게시글_이미지_조회)|X|완료|
@@ -46,8 +48,6 @@
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O|완료|
 |PATCH|/articles/offers/{offerId}|[가격채택](./가격채택)|O|완료|
-|GET|/articles?memberId={memberId}&status=trading|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
-|GET|/articles?memberId={memberId}&status=completed|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
 
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|기타|
