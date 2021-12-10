@@ -4,18 +4,18 @@
 ## 인증 인가
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|POST|/members|[회원가입](./회원가입)|X|구현완료|
-|POST|/members/login|[email로그인](./email로그인)|X|구현완료|
+|POST|/members|[회원가입](./회원가입)|X|완료|
+|POST|/members/login|[email로그인](./email로그인)|X|완료|
 |POST|/login|[social로그인](./social로그인)|X||
-|GET|/members?email={email}|[email중복확인](./email중복확인)|X|구현완료|
+|GET|/members?email={email}|[email중복확인](./email중복확인)|X|완료|
 |DELETE|/members|[회원탈퇴](./회원탈퇴)|O||
 
 
 ## 사용자
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|PATCH|/members/me|[개인정보 수정](./개인정보_수정)|O|구현완료|
-|GET|/members/me|[개인정보 조회](./개인정보_조회)|O|구현완료|
+|PATCH|/members/me|[개인정보 수정](./개인정보_수정)|O|완료|
+|GET|/members/me|[개인정보 조회](./개인정보_조회)|O|완료|
 |GET|/members/{memberId}|[타 사용자 프로필 정보 조회](./타_사용자_프로필_정보_조회)|X||
 |GET|/members/mypage|[내 사용자 프로필 정보 조회](./내_사용자_프로필_정보_조회)|O||
 
