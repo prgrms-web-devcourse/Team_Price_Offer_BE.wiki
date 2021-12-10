@@ -90,9 +90,9 @@
 
 ```json
 {
-        "contents": [
+        "elements": [
             {
-                "articleId": 4,
+                "id": 4,
                 "mainImageUrl": "string",
                 "title": "string",
                 "price": 36500,
@@ -106,7 +106,7 @@
                 "liked": false
             },
             {
-                "articleId": 2,
+                "id": 2,
                 "mainImageUrl": "string",
                 "title": "string",
                 "price": 8000,
