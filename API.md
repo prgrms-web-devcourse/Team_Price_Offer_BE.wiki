@@ -66,5 +66,5 @@
 ## 이미지 URL 변환
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|POST|/articles/imageUrls|[상품 이미지 -> URL 변환](./상품이미지URL변환)|X||
-|POST|/members/imageUrls|[사용자 프로필 이미지 -> URL 변환](./사용자프로필이미지URL변환)|X||
+|POST|/articles/imageUrls|[상품 이미지 -> URL 변환](./상품이미지URL변환)|X|완료|
+|POST|/members/imageUrls|[사용자 프로필 이미지 -> URL 변환](./사용자프로필이미지URL변환)|X|완료|
