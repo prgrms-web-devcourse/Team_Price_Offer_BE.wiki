@@ -37,7 +37,7 @@
 |GET|/articles|[전체 게시글 조회(페이징)](./전체_게시글_조회(페이징))|X|완료|
 |GET|/articles?categoryCode={categoryCode}|[특정 카테고리의 전체 게시글 조회(페이징)](./특정_카테고리의_전체_게시글_조회(페이징))|X|완료|
 |GET|/articles?memberId={memberId}&tradeStatusCode={tradeStatusCode}|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X||
-|GET|/articles?memberId={memberId}&status=completed|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
+|GET|/articles?memberId={memberId}&tradeStatusCode={tradeStatusCode}|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X||
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|완료|
 |GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|완료|
 |GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지URL 전체 조회](./단건_게시글_이미지_조회)|X|완료|
