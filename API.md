@@ -27,8 +27,8 @@
 ## 리뷰
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|GET|/reviews?memberId={memberId}&status=buy|[구매 후기 조회(페이징)](./구매_후기_조회)|X||
-|GET|/reviews?memberId={memberId}&status=sell|[판매 후기 조회(페이징)](./판매_후기_조회)|X||
+|GET|/reviews?memberId={memberId}&status=buy|[구매한 상품의 후기 조회(페이징)](./구매_후기_조회)|X||
+|GET|/reviews?memberId={memberId}&status=sell|[판매한 상품의 후기 조회(페이징)](./판매_후기_조회)|X||
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
 
 ## 게시글
