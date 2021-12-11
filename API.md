@@ -41,6 +41,7 @@
 |GET|/articles?tradeStatusCode=4|[판매중인 게시글만 조회(페이징)](./판매중인_게시글만_조회(페이징))|X|완료|
 |GET|/articles?memberId={memberId}&tradeStatusCode={tradeStatusCode}|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X|완료|
 |GET|/articles?memberId={memberId}&tradeStatusCode={tradeStatusCode}|[사용자가 판매완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X|완료|
+|GET|/articles?memberId={memberId}|[사용자가 작성한 게시글 모두 조회(페이징)](.사용자가_작성한_게시글_모두_조회(페이징))|X||
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|완료|
 |GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|완료|
 |GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지URL 전체 조회](./단건_게시글_이미지_조회)|X|완료|
