@@ -29,6 +29,7 @@
 |--|--|--|--|--|
 |GET|/reviews?memberId={memberId}&status=buy|[구매 후기 조회(페이징)](./구매_후기_조회)|X||
 |GET|/reviews?memberId={memberId}&status=sell|[판매 후기 조회(페이징)](./판매_후기_조회)|X||
+|POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
 
 ## 게시글
 |HTTP 메소드|URI|설명|인증여부|기타|
@@ -46,7 +47,6 @@
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|O|완료|
 |GET|/articles/infos|[code-name 형태의 정보 제공](./code-name_형태의_정보_제공)|X|완료|
 |PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O|완료|
-|POST|/reviews/offers/{offerId}?toMember={memberId}|[사용자 거래후기 추가](./사용자_거래후기_추가)|O||
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O|완료|
 |PATCH|/articles/offers/{offerId}|[가격채택](./가격채택)|O|완료|
 
