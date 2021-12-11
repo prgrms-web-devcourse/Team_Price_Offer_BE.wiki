@@ -29,7 +29,7 @@
 |--|--|--|--|--|
 |GET|/reviews?memberId={memberId}&status=buy|[구매한 상품의 후기 조회(페이징)](./구매_후기_조회)|X||
 |GET|/reviews?memberId={memberId}&status=sell|[판매한 상품의 후기 조회(페이징)](./판매_후기_조회)|X||
-|POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에 대해 거래후기 추가](./사용자_거래후기_추가)|O||
+|POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에 대한 거래후기 추가](./사용자_거래후기_추가)|O||
 |GET|/reviews?articleId={articleId}&status=sell|[판매완료상품에서 받은후기보기](./판매완료상품에서_받은후기보기)|O||
 
 ## 게시글
