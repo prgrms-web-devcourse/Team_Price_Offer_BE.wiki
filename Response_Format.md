@@ -518,12 +518,6 @@
 
 ```json
 {
-  "pageInfo": {
-    "currentPage": 1,
-    "lastPage": 5,
-    "countPerPage": 3,
-    "totalSize": 15
-  },
   "elements" : [
     {
       "content" : "쪽지 내용",
@@ -539,7 +533,13 @@
   "userProfileImage" : "http://s3.amazon.  : 상대 프로필 이미지 url"
   "productName" : "상품 이름",
   "productImage" : "http://s3.amazon.",
-  "offerPrice" : "해당 제품 제안 가격"
+  "offerPrice" : "해당 제품 제안 가격",
+  "pageInfo": {
+    "currentPage": 1,
+    "lastPage": 5,
+    "countPerPage": 3,
+    "totalSize": 15
+  }
 }
 
 ```
@@ -548,12 +548,6 @@
 
 ```json
 {
-  "pageInfo": {
-    "currentPage": 1,
-    "lastPage": 5,
-    "countPerPage": 3,
-    "totalSize": 15
-  },
   "elements" : [
     {
       "userInfo" : {
@@ -579,7 +573,13 @@
         "created_date" : "YYYY-MM-DD HH:MM:SS"
       }
     }
-  ]
+  ],
+  "pageInfo": {
+    "currentPage": 1,
+    "lastPage": 5,
+    "countPerPage": 3,
+    "totalSize": 15
+  }
 }
 
 ```
