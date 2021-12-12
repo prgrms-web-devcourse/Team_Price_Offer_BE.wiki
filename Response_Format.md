@@ -524,7 +524,7 @@
     "countPerPage": 3,
     "totalSize": 15
   },
-  "messages" : [
+  "elements" : [
     {
       "content" : "쪽지 내용",
       "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
@@ -554,7 +554,7 @@
     "countPerPage": 3,
     "totalSize": 15
   },
-  "messageBox" : [
+  "elements" : [
     {
       "userInfo" : {
         "userNickName" : "상대방 닉네임",
