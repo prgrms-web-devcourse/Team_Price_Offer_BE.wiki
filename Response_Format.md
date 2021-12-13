@@ -186,7 +186,8 @@
     "price": 1500,
     "createdDate": "2021-12-02 19:19:18",
     "isSelected": false
-  }
+  },
+  "offerCountOfCurrentMember": 0
 }
 ```
 
@@ -227,7 +228,8 @@
        "totalElementCount": 2,
        "isFirstPage": true,
        "isLastPage": true
-   }
+   },
+   "offerCountOfCurrentMember": 1
 }
 ```
 
