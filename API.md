@@ -28,6 +28,8 @@
 |--|--|--|--|--|
 |GET|/reviews?memberId={memberId}&status=buy|[구매한 상품의 후기 조회(페이징)](./구매_후기_조회)|X||
 |GET|/reviews?memberId={memberId}&status=sell|[판매한 상품의 후기 조회(페이징)](./판매_후기_조회)|X||
+|GET|/reviews?articleId={articleId}&status=buy|[구매한 상품의 후기 단건조회](./구매한-상품의-후기-단건조회)|O||
+|GET|/reviews?articleId={articleId}&status=sell|[판매한 상품의 후기 단건조회](./판매한-상품의-후기-단건조회)|O||
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에 대한 거래후기 추가](./판매자가-구매자에-대한-거래후기-추가)|O|완료|
 |POST|/reviews?articleId={articleId}&toMember={memberId}|[구매자가 판매자에 대한 거래후기 추가](./구매자가-판매자에-대한-거래후기-추가)|O|완료|
 |GET|/reviews?articleId={articleId}&status=sell|[판매완료상품에서 받은후기보기](./판매완료상품에서_받은후기보기)|O||
