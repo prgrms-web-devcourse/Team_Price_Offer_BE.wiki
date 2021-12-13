@@ -6,7 +6,6 @@
 |--|--|--|--|--|
 |POST|/members|[회원가입](./회원가입)|X|완료|
 |POST|/members/login|[email로그인](./email로그인)|X|완료|
-|POST|/login|[social로그인](./social로그인)|X||
 |GET|/members?email={email}|[email중복확인](./email중복확인)|X|완료|
 |DELETE|/members|[회원탈퇴](./회원탈퇴)|O||
 
