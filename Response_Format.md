@@ -184,7 +184,7 @@
     },
     "articleId": 2,
     "price": 1500,
-    "createdDate": "2021-12-02 19:19:18",
+    "createdDate": "2021-12-02T19:19:18",
     "isSelected": false
   },
   "offerCountOfCurrentMember": 0
@@ -205,7 +205,7 @@
            },
            "articleId": 2,
            "price": 1500,
-           "createdDate": "2021-12-02 19:19:18",
+           "createdDate": "2021-12-02T19:19:18",
            "isSelected": false
        },
        {
@@ -217,7 +217,7 @@
            },
            "articleId": 2,
            "price": 1700,
-           "createdDate": "2021-12-03 19:19:18",
+           "createdDate": "2021-12-03T19:19:18",
            "isSelected": true
        }
    ],
@@ -251,7 +251,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
-      "createdDate": "2021-12-02 19:19:18"
+      "createdDate": "2021-12-02T19:19:18"
     }
 }
 ```
@@ -276,7 +276,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
-      "createdDate": "2021-12-02 19:19:18"
+      "createdDate": "2021-12-02T19:19:18"
     },
     {
       "id": 5,
@@ -292,7 +292,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
-      "createdDate": "2021-12-02 19:19:18"
+      "createdDate": "2021-12-02T19:19:18"
     },
     {
       "id": 6,
@@ -308,7 +308,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
-      "createdDate": "2021-12-02 19:19:18"
+      "createdDate": "2021-12-02T19:19:18"
     }
   ],
   "pageInfo": {
@@ -496,12 +496,12 @@
     {
       "content" : "쪽지 내용",
       "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
-      "createdDate" : "YYYY-MM-DD HH:MM:SS"
+      "createdDate" : "YYYY-MM-DDTHH:MM:SS"
     }, 
     {
       "content" : "쪽지 내용",
       "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
-      "createdDate" : "YYYY-MM-DD HH:MM:SS"
+      "createdDate" : "YYYY-MM-DDTHH:MM:SS"
     }
   ]
   "userProfileImage" : "http://s3.amazon.  : 상대 프로필 이미지 url"
