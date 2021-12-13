@@ -16,7 +16,7 @@
       "email": "awesomeo184@gmail.com",
       "offerLevel": 1
       "nickname": "awesomeo184",
-      "profileImage": "profile_image_url",
+      "profileImageUrl": "profile_image_url",
       "address": "동대문구 회기동"
     }
   }
@@ -34,7 +34,7 @@
     "email": "awesomeo184@gmail.com",
     "offerLevel": 1
     "nickname": "awesomeo184",
-    "profileImage": "profile_image_url",
+    "profileImageUrl": "profile_image_url",
     "address": "동대문구 회기동"
   }
 }
@@ -52,7 +52,7 @@
 		"id": 1,
 		"offerLevel": 1,
 		"nickname": "awesomeo184",
-		"profileImage": "aws.bucket.url",
+		"profileImageUrl": "aws.bucket.url",
 		"address": "동대문구 회기동" 
 	},
 	"sellingArticleCount": 30,
@@ -70,7 +70,7 @@
 		"id": 1,
 		"offerLevel": 1,
 		"nickname": "awesomeo184",
-		"profileImage": "aws.bucket.url",
+		"profileImageUrl": "aws.bucket.url",
 		"address": "동대문구 회기동" 
 	},
 	"sellingArticleCount": 30,
@@ -504,9 +504,9 @@
       "createdDate" : "YYYY-MM-DDTHH:MM:SS"
     }
   ]
-  "userProfileImage" : "http://s3.amazon.  : 상대 프로필 이미지 url"
+  "userProfileImageUrl" : "http://s3.amazon.  : 상대 프로필 이미지 url"
   "productName" : "상품 이름",
-  "productImage" : "http://s3.amazon.",
+  "productImageUrl" : "http://s3.amazon.",
   "offerPrice" : "해당 제품 제안 가격",
   "pageInfo": {
     "currentPage": 1,
@@ -526,10 +526,10 @@
     {
       "userInfo" : {
         "userNickName" : "상대방 닉네임",
-        "userProfileImage" : "https://s3.amazon : 상대 프로필 이미지",
+        "userProfileImageUrl" : "https://s3.amazon : 상대 프로필 이미지",
         "address" : "상대방 주소"
       },
-      "productImage" : "https://s3.amazon : 상품 대표 이미지 url",
+      "productImageUrl" : "https://s3.amazon : 상품 대표 이미지 url",
       "message" : {
         "content" : "팔렸습니다",
         "created_date" : "YYYY-MM-DD HH:MM:SS"
@@ -538,10 +538,10 @@
     {
       "userInfo" : {
         "userNickName" : "상대방 닉네임",
-        "userProfileImage" : "https://s3.amazon : 상대 프로필 이미지",
+        "userProfileImageUrl" : "https://s3.amazon : 상대 프로필 이미지",
         "address" : "상대방 주소"
       },
-      "productImage" : "https://s3.amazon : 상품 대표 이미지 url",
+      "productImageUrl" : "https://s3.amazon : 상품 대표 이미지 url",
       "message" : {
         "content" : "팔렸습니다",
         "created_date" : "YYYY-MM-DD HH:MM:SS"
