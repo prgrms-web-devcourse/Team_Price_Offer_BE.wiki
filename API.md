@@ -28,8 +28,8 @@
 |--|--|--|--|--|
 |GET|/reviews?memberId={memberId}&status=buy|[구매한 상품의 후기 조회(페이징)](./구매_후기_조회)|X||
 |GET|/reviews?memberId={memberId}&status=sell|[판매한 상품의 후기 조회(페이징)](./판매_후기_조회)|X||
-|POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에 대한 거래후기 추가](./판매자가-구매자에-대한-거래후기-추가)|O|배포전|
-|POST|/reviews?articleId={articleId}&toMember={memberId}|[구매자가 판매자에 대한 거래후기 추가](./구매자가-판매자에-대한-거래후기-추가)|O|배포전|
+|POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에 대한 거래후기 추가](./판매자가-구매자에-대한-거래후기-추가)|O|완료|
+|POST|/reviews?articleId={articleId}&toMember={memberId}|[구매자가 판매자에 대한 거래후기 추가](./구매자가-판매자에-대한-거래후기-추가)|O|완료|
 |GET|/reviews?articleId={articleId}&status=sell|[판매완료상품에서 받은후기보기](./판매완료상품에서_받은후기보기)|O||
 
 ## 게시글
@@ -42,7 +42,7 @@
 |GET|/articles?tradeStatusCode=4|[판매중인 게시글만 조회(페이징)](./판매중인_게시글만_조회(페이징))|X|완료|
 |GET|/articles?memberId={memberId}&tradeStatusCode=4|[사용자가 판매중인 게시글 조회(페이징)](.사용자가_판매중인_게시글_조회(페이징))|X|완료|
 |GET|/articles?memberId={memberId}&tradeStatusCode=8|[사용자가 거래완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X|완료|
-|GET|/articles?memberId={memberId}|[사용자가 작성한 게시글 모두 조회(페이징)](.사용자가_작성한_게시글_모두_조회(페이징))|X|배포전|
+|GET|/articles?memberId={memberId}|[사용자가 작성한 게시글 모두 조회(페이징)](.사용자가_작성한_게시글_모두_조회(페이징))|X|완료|
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|완료|
 |GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|완료|
 |GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지URL 전체 조회](./단건_게시글_이미지_조회)|X|완료|
