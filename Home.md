@@ -1,6 +1,6 @@
 # Price Offer 팀의 백엔드 wiki입니다!
 
-### [백엔드 노션](https://www.notion.so/backend-devcourse/6ee7bbe45c984bb2ae7e3994d4aaaaf2)
+### [기획 및 일정관리](https://www.notion.so/backend-devcourse/4-Price-Offer-1144520571434792b3ce34c74f721c5f)
 
 ### API 명세서
 - [API docs](./API)
