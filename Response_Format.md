@@ -14,7 +14,7 @@
       "id": 1,
       "token": "jwt.token.here",
       "email": "awesomeo184@gmail.com",
-      "appleLevel": 1
+      "offerLevel": 1
       "nickname": "awesomeo184",
       "profileImage": "profile_image_url",
       "address": "동대문구 회기동"
@@ -32,7 +32,7 @@
     "id": 1,
     "token": "jwt.token.here",
     "email": "awesomeo184@gmail.com",
-    "appleLevel": 1
+    "offerLevel": 1
     "nickname": "awesomeo184",
     "profileImage": "profile_image_url",
     "address": "동대문구 회기동"
@@ -50,7 +50,7 @@
 {
 	"member": {
 		"id": 1,
-		"appleLevel": 1,
+		"offerLevel": 1,
 		"nickname": "awesomeo184",
 		"profileImage": "aws.bucket.url",
 		"address": "동대문구 회기동" 
@@ -68,7 +68,7 @@
 {
 	"member": {
 		"id": 1,
-		"appleLevel": 1,
+		"offerLevel": 1,
 		"nickname": "awesomeo184",
 		"profileImage": "aws.bucket.url",
 		"address": "동대문구 회기동" 
@@ -91,7 +91,7 @@
             "author": {
                 "id": 1,
                 "email": "string",
-                "appleLevel": 1,
+                "offerLevel": 1,
                 "nickname": "123",
                 "profileImageUrl": "http://naver.com",
                 "address": "string"
@@ -235,29 +235,22 @@
 
 ```json
 {
-  "review": {
-    "id": 4,
-    "reviewer": {
-      "id": 1,
-      "nickname": "awesomeo184",
-      "appleLevel": 1
-    },
-    "reviewee": {
-      "id": 2,
-      "nickname": "awesomeT",
-      "appleLevel": 1
-    }
-    "reviewedArticle": {
-      "id": 1,
-      "title": "exam title"
-    },
-    "reviewScore": {
+    "review": {
+      "id": 4,
+      "reviewer": {
+        "id": 1,
+        "profileImageUrl": "http://~~~"
+        "nickname": "awesomeo184",
+        "offerLevel": 1
+      },
+      "article": {
+          "id": 1,
+          "title": "exam title"
+      },
       "score": 2,
-      "name": "좋아요"
-    },
-    "content": "쿨거래 조아요"
-    "createdDate": "2021-12-02 19:19:18"
-  }
+      "content": "쿨거래 조아요"
+      "createdDate": "2021-12-02 19:19:18"
+    }
 }
 ```
 
@@ -271,22 +264,15 @@
       "id": 4,
       "reviewer": {
         "id": 1,
+        "profileImageUrl": "http://~~~"
         "nickname": "awesomeo184",
-        "appleLevel": 1
+        "offerLevel": 1
       },
-      "reviewee": {
-        "id": 2,
-        "nickname": "awesomeT",
-        "appleLevel": 1
-      }
-      "reviewedArticle": {
-      "id": 1,
-      "title": "exam title"
+      "article": {
+          "id": 1,
+          "title": "exam title"
       },
-      "reviewScore": {
       "score": 2,
-      "name": "좋아요"
-      },
       "content": "쿨거래 조아요"
       "createdDate": "2021-12-02 19:19:18"
     },
@@ -294,22 +280,15 @@
       "id": 5,
       "reviewer": {
         "id": 1,
+        "profileImageUrl": "http://~~~"
         "nickname": "awesomeo184",
-        "appleLevel": 1
+        "offerLevel": 1
       },
-      "reviewee": {
-        "id": 2,
-        "nickname": "awesomeT",
-        "appleLevel": 1
-      }
-      "reviewedArticle": {
-      "id": 1,
-      "title": "exam title"
+      "article": {
+          "id": 1,
+          "title": "exam title"
       },
-      "reviewScore": {
       "score": 2,
-      "name": "좋아요"
-      },
       "content": "쿨거래 조아요"
       "createdDate": "2021-12-02 19:19:18"
     },
@@ -317,25 +296,18 @@
       "id": 6,
       "reviewer": {
         "id": 1,
+        "profileImageUrl": "http://~~~"
         "nickname": "awesomeo184",
-        "appleLevel": 1
+        "offerLevel": 1
       },
-      "reviewee": {
-        "id": 2,
-        "nickname": "awesomeT",
-        "appleLevel": 1
-      }
-      "reviewedArticle": {
-      "id": 1,
-      "title": "exam title"
+      "article": {
+          "id": 1,
+          "title": "exam title"
       },
-      "reviewScore": {
       "score": 2,
-      "name": "좋아요"
-      },
       "content": "쿨거래 조아요"
       "createdDate": "2021-12-02 19:19:18"
-    },
+    }
   ],
   "pageInfo": {
        "currentPageNumber": 1,
