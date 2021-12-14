@@ -107,6 +107,10 @@
                 "name": "판매중"
             },
             "tradeArea": "서울시 강남구",
+            "productStatus": {
+                "code": 2,
+                "name": "새상품"
+            },
             "tradeMethod": {
                 "code": 4,
                 "name": "택배거래"
