@@ -523,6 +523,9 @@
 ```
 
 # MessageRoomInfo
+
+``` json
+
 {
   "messageRoominfo": {
     "articleInfo": {
@@ -536,6 +539,8 @@
     } 
   }
 }
+```
+
 # MessageBox
 
 ```json
