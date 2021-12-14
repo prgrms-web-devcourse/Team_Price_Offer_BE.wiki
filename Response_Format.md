@@ -522,6 +522,20 @@
 
 ```
 
+# MessageRoomInfo
+{
+  "messageRoominfo": {
+    "articleInfo": {
+      "title": "Galaxy2",
+      "price": 100,
+      "offerPrice": 2344
+    },
+    "messagePartnerInfo": {
+      "nickName": "2",
+      "profileImageUrl": "http://s3.amazon."
+    } 
+  }
+}
 # MessageBox
 
 ```json
