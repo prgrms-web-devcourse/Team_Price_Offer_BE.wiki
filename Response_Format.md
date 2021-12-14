@@ -496,28 +496,31 @@
 
 ```json
 {
-  "elements" : [
-    {
-      "content" : "쪽지 내용",
-      "isSendMessage" : "보낸 쪽지 : true, 받은 쪽지 : false",
-      "createdDate" : "YYYY-MM-DDTHH:MM:SS"
-    }, 
-    {
-      "content" : "쪽지 내용",
-      "isSendMessage" : "보낸 쪽지 : true, 받은 쪽지 : false",
-      "createdDate" : "YYYY-MM-DDTHH:MM:SS"
-    }
-  ]
-  "userProfileImageUrl" : "http://s3.amazon.  : 상대 프로필 이미지 url"
-  "productName" : "상품 이름",
-  "productImageUrl" : "http://s3.amazon.",
-  "offerPrice" : "해당 제품 제안 가격",
-  "pageInfo": {
-    "currentPage": 1,
-    "lastPage": 5,
-    "countPerPage": 3,
-    "totalSize": 15
-  }
+        "elements": [
+            {
+                "content": "offer 쪽지",
+                "isSendMessage": true,
+                "createdDate": "2021-12-15T00:12:43"
+            },
+            {
+                "content": "일반 쪽지 member 2-> member 1",
+                "isSendMessage": true,
+                "createdDate": "2021-12-15T00:13:49"
+            },
+            {
+                "content": "일반 쪽지 member 1->member 2",
+                "isSendMessage": false,
+                "createdDate": "2021-12-15T00:15:31"
+            }
+        ],
+        "pageInfo": {
+            "currentPageNumber": 1,
+            "lastPageNumber": 1,
+            "sizePerPage": 20,
+            "totalElementCount": 3,
+            "isLastPage": true,
+            "isFirstPage": true
+        }
 }
 
 ```
