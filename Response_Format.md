@@ -499,12 +499,12 @@
   "elements" : [
     {
       "content" : "쪽지 내용",
-      "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
+      "isSendMessage" : "보낸 쪽지 : true, 받은 쪽지 : false",
       "createdDate" : "YYYY-MM-DDTHH:MM:SS"
     }, 
     {
       "content" : "쪽지 내용",
-      "isReceived" : "받은 쪽지 : true, 보낸 쪽지 : false",
+      "isSendMessage" : "보낸 쪽지 : true, 받은 쪽지 : false",
       "createdDate" : "YYYY-MM-DDTHH:MM:SS"
     }
   ]
