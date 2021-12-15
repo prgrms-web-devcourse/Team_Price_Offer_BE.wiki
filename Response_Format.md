@@ -605,3 +605,11 @@
   "isLiked": true
 }
 ```
+
+# ReviewCreateResponse
+```json
+{
+        "id": 2,
+        "createdDate": "2021-12-15T14:39:22"
+}
+```
