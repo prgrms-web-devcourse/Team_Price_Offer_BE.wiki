@@ -31,6 +31,7 @@
 |GET|/reviews?articleId={articleId}|[구매한/판매한 상품의 후기 단건조회](./구매한-판매한-상품의-후기-단건조회)|O||
 |POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에게 거래후기 남기기](./판매자가-구매자에-대한-거래후기-추가)|O|deprecated|
 |POST|/reviews?articleId={articleId}&toMember={memberId}|[구매자가 판매자에게 거래후기 남기기](./구매자가-판매자에-대한-거래후기-추가)|O|deprecated|
+|POST|/reviews?articleId={articleId}|[거래후기 남기기](./거래후기-남기기)|O|배포전|
 |GET|/reviews?articleId={articleId}&status=sell|[판매완료상품에서 받은후기보기](./판매완료상품에서_받은후기보기)|O||
 
 ## 게시글
