@@ -29,8 +29,6 @@
 |GET|/reviews?memberId={memberId}&role=buyer|[특정 사용자가 구매한 상품의 후기 조회(페이징)](./구매_후기_조회)|X|배포전|
 |GET|/reviews?memberId={memberId}&role=seller|[특정 사용자가 판매한 상품의 후기 조회(페이징)](./판매_후기_조회)|X|배포전|
 |GET|/reviews?articleId={articleId}|[구매한/판매한 상품의 후기 단건조회](./구매한-판매한-상품의-후기-단건조회)|O||
-|POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에게 거래후기 남기기](./판매자가-구매자에-대한-거래후기-추가)|O|deprecated|
-|POST|/reviews?articleId={articleId}&toMember={memberId}|[구매자가 판매자에게 거래후기 남기기](./구매자가-판매자에-대한-거래후기-추가)|O|deprecated|
 |POST|/reviews?articleId={articleId}|[거래후기 남기기](./거래후기-남기기)|O|배포전|
 |GET|/reviews?articleId={articleId}&status=sell|[판매완료상품에서 받은후기보기](./판매완료상품에서_받은후기보기)|O||
 
@@ -75,3 +73,9 @@
 |--|--|--|--|--|
 |POST|/articles/imageUrls|[상품 이미지 -> URL 변환](./상품이미지URL변환)|X|완료|
 |POST|/members/imageUrls|[사용자 프로필 이미지 -> URL 변환](./사용자프로필이미지URL변환)|X|완료|
+
+## Deprecated API
+|HTTP 메소드|URI|설명|인증여부|기타|
+|--|--|--|--|--|
+|POST|/reviews/offers/{offerId}?toMember={memberId}|[판매자가 구매자에게 거래후기 남기기](./판매자가-구매자에-대한-거래후기-추가)|O|deprecated|
+|POST|/reviews?articleId={articleId}&toMember={memberId}|[구매자가 판매자에게 거래후기 남기기](./구매자가-판매자에-대한-거래후기-추가)|O|deprecated|
