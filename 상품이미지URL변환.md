@@ -3,7 +3,7 @@
 ### Header
 - Content-Type: multipart/form-data
 
-### Request Body(?)
+### Body
 
 | 변수              | 타입   | 설명          |비고|
 | ----------------- | ------ | ------------- |--|
