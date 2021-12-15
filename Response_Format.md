@@ -254,8 +254,7 @@
           "title": "exam title"
       },
       "score": 2,
-      "content": "쿨거래 조아요"
-      "isWritingAvailableFromCurrentMember": false,
+      "content": "쿨거래 조아요",
       "createdDate": "2021-12-02T19:19:18"
     }
 }
