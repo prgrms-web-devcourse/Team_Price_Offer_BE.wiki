@@ -496,6 +496,15 @@
 }
 ```
 
+# MessageContentAfterSendMessage
+
+```json
+{
+        "content": "일반 쪽지 1->2",
+        "createdDate": "2021-12-15T12:56:28"
+}
+```
+
 # AllMessage
 
 ```json
