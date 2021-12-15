@@ -28,7 +28,7 @@
 |--|--|--|--|--|
 |GET|/reviews?memberId={memberId}&role=buyer|[특정 사용자가 구매한 상품의 후기 조회(페이징)](./구매_후기_조회)|X|완료|
 |GET|/reviews?memberId={memberId}&role=seller|[특정 사용자가 판매한 상품의 후기 조회(페이징)](./판매_후기_조회)|X|완료|
-|GET|/reviews/me?articleId={articleId}|[내가 남긴 후기 단건조회](./내가-남긴-후기-단건조회)|O|배포전|
+|GET|/reviews/me?articleId={articleId}|[내가 남긴 후기 단건조회](./내가-남긴-후기-단건조회)|O|완료|
 |POST|/reviews?articleId={articleId}|[거래후기 남기기](./거래후기-남기기)|O|완료|
 
 ## 게시글
