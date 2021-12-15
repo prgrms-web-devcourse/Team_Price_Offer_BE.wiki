@@ -184,7 +184,8 @@
     "offerer": {
       "id": 1,
       "nickname": "awesomeo184",
-      "address": "동대문구 회기동"
+      "address": "동대문구 회기동",
+      "offerLevel": 1
     },
     "articleId": 2,
     "price": 1500,
@@ -205,7 +206,8 @@
           "offerer": {
               "id": 1,
               "nickname": "awesomeo184",
-              "address": "동대문구 회기동"
+              "address": "동대문구 회기동",
+              "offerLevel": 2
            },
            "articleId": 2,
            "price": 1500,
@@ -217,7 +219,8 @@
            "offerer": {
               "id": 2,
               "nickname": "awesomeo184",
-              "address": "동대문구 회기동"
+              "address": "동대문구 회기동",
+              "offerLevel": 2
            },
            "articleId": 2,
            "price": 1700,
