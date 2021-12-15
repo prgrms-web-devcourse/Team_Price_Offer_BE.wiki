@@ -548,38 +548,28 @@
 
 ```json
 {
-  "elements" : [
-    {
-      "userInfo" : {
-        "userNickName" : "상대방 닉네임",
-        "userProfileImageUrl" : "https://s3.amazon : 상대 프로필 이미지",
-        "address" : "상대방 주소"
-      },
-      "productImageUrl" : "https://s3.amazon : 상품 대표 이미지 url",
-      "message" : {
-        "content" : "팔렸습니다",
-        "created_date" : "YYYY-MM-DD HH:MM:SS"
-      }
-    },
-    {
-      "userInfo" : {
-        "userNickName" : "상대방 닉네임",
-        "userProfileImageUrl" : "https://s3.amazon : 상대 프로필 이미지",
-        "address" : "상대방 주소"
-      },
-      "productImageUrl" : "https://s3.amazon : 상품 대표 이미지 url",
-      "message" : {
-        "content" : "팔렸습니다",
-        "created_date" : "YYYY-MM-DD HH:MM:SS"
-      }
-    }
-  ],
-  "pageInfo": {
-    "currentPage": 1,
-    "lastPage": 5,
-    "countPerPage": 3,
-    "totalSize": 15
-  }
+        "elements": [
+            {
+                "userInfo": {
+                    "nickName": "2",
+                    "profileImageUrl": null,
+                    "address": "asf"
+                },
+                "productImageUrl": "sad",
+                "message": {
+                    "content": "제안 쪽지66",
+                    "createdDate": "2021-12-15T12:41:04"
+                }
+            }
+        ],
+        "pageInfo": {
+            "currentPageNumber": 1,
+            "lastPageNumber": 1,
+            "sizePerPage": 20,
+            "totalElementCount": 1,
+            "isLastPage": true,
+            "isFirstPage": true
+        }
 }
 
 ```
