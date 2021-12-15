@@ -59,7 +59,7 @@
 |--|--|--|--|--|
 |POST|/messages/member/{memberId}/offerId/{offerId}?articeId={articleId}|[가격 제안자에게 쪽지 전송](./가격_제안자에게_쪽지_전송)|O|완료|
 |POST|/messages/messageRoom/{messageRoomId}|[대화방에서 상대에게 쪽지 전송](./대화방에서_상대에게_쪽지_전송)|O|완료|
-|GET|/messages/messageRoom/{messageRoomId}/contents|[상대방과의 쪽지내역 조회(페이징)](./특정_상품_거래대상자와의_쪽지_조회(페이징))|O|완료|
+|GET|/messages/messageRoom/{messageRoomId}/contents|[상대방과의 쪽지내역 조회(페이징)](./상대방과의_쪽지내역_조회(페이징))|O|완료|
 |GET|/messages/messageRoom/{messageRoomId}/messageRoomInfo|[쪽지 상대 정보, Offer 정보 조회](./쪽지-상대-정보,-Offer-정보-조회)|O|완료|
 |DELETE|/messages/messageRoomId/{messageRoomId}|[특정 상품 판매자와의 쪽지함 전체 삭제](./특정_사용자와의_쪽지함_전체_삭제)|O|보류|
 |GET|/messages/messageBox|[나의 쪽지함 조회(페이징)](./나의_쪽지함_조회(페이징))|O|완료|
