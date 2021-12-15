@@ -279,7 +279,7 @@
           "title": "exam title"
       },
       "score": 2,
-      "content": "쿨거래 조아요"
+      "content": "쿨거래 조아요",
       "isWritingAvailableFromCurrentMember": true,
       "createdDate": "2021-12-02T19:19:18"
     },
@@ -296,7 +296,7 @@
           "title": "exam title"
       },
       "score": 2,
-      "content": "쿨거래 조아요"
+      "content": "쿨거래 조아요",
       "isWritingAvailableFromCurrentMember": false,
       "createdDate": "2021-12-02T19:19:18"
     },
@@ -313,7 +313,7 @@
           "title": "exam title"
       },
       "score": 2,
-      "content": "쿨거래 조아요"
+      "content": "쿨거래 조아요",
       "isWritingAvailableFromCurrentMember": true,
       "createdDate": "2021-12-02T19:19:18"
     }
