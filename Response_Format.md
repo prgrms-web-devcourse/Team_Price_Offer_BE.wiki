@@ -568,20 +568,34 @@
                 },
                 "productImageUrl": "sad",
                 "message": {
-                    "content": "제안 쪽지66",
-                    "createdDate": "2021-12-15T12:41:04"
-                }
+                    "content": "제안 쪽지 2->1 offer 2 article 2",
+                    "createdDate": "2021-12-15T13:55:19"
+                },
+                "messageRoomId": 4
+            },
+            {
+                "userInfo": {
+                    "nickName": "2",
+                    "profileImageUrl": null,
+                    "address": "asf"
+                },
+                "productImageUrl": "sad",
+                "message": {
+                    "content": "제안 쪽지 2->1 offer 1 article 1",
+                    "createdDate": "2021-12-15T13:55:08"
+                },
+                "messageRoomId": 2
             }
         ],
         "pageInfo": {
             "currentPageNumber": 1,
             "lastPageNumber": 1,
             "sizePerPage": 20,
-            "totalElementCount": 1,
+            "totalElementCount": 2,
             "isLastPage": true,
             "isFirstPage": true
         }
-}
+    }
 
 ```
 
