@@ -496,7 +496,7 @@
 }
 ```
 
-# MessageContentAfterSendMessage
+# MessageContent
 
 ```json
 {
