@@ -255,6 +255,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
+      "isAvailWriteReviewFromCurrentMember": false,
       "createdDate": "2021-12-02T19:19:18"
     }
 }
@@ -280,6 +281,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
+      "isAvailWriteReviewFromCurrentMember": true,
       "createdDate": "2021-12-02T19:19:18"
     },
     {
@@ -296,6 +298,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
+      "isAvailWriteReviewFromCurrentMember": false,
       "createdDate": "2021-12-02T19:19:18"
     },
     {
@@ -312,6 +315,7 @@
       },
       "score": 2,
       "content": "쿨거래 조아요"
+      "isAvailWriteReviewFromCurrentMember": true,
       "createdDate": "2021-12-02T19:19:18"
     }
   ],
