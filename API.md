@@ -57,7 +57,7 @@
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|POST|/messages/member/{memberId}/offerId/{offerId}|[가격 제안자에게 쪽지 전송](./가격_제안자에게_쪽지_전송)|O|완료|
+|POST|/messages/member/{memberId}/offerId/{offerId}?articeId={articleId}|[가격 제안자에게 쪽지 전송](./가격_제안자에게_쪽지_전송)|O|완료|
 |POST|/messages/messageRoom/{messageRoomId}|[대화방에서 상대에게 쪽지 전송](./특정_상품의_거래대상자에게_쪽지보내기)|O|완료|
 |GET|/messages/messageRoom/{messageRoomId}/contents|[상대방과의 쪽지내역 조회(페이징)](./특정_상품_거래대상자와의_쪽지_조회(페이징))|O|완료|
 |GET|/messages/messageRoom/{messageRoomId}/messageRoomInfo|[쪽지 상대 정보, Offer 정보 조회](./쪽지-상대-정보,-Offer-정보-조회)|O|완료|
