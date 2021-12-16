@@ -548,7 +548,8 @@
         "articleInfo": {
             "title": "Galaxy1",
             "price": 100,
-            "offerPrice": 2344
+            "offerPrice": 2344,
+            "productImageUrl" : "상품 이미지 url"
         },
         "messagePartnerInfo": {
             "nickName": "2",
