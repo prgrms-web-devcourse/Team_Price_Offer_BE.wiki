@@ -618,6 +618,7 @@
 ```
 
 # ArticlesWithOfferInfos
+- 기존 Articles 응답형식에서 "offer"만 추가된 형태입니다.
 ```json
 {
         "elements": [
