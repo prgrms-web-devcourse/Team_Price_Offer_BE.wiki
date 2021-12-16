@@ -618,7 +618,6 @@
 ```
 
 # ArticlesWithOfferInfos
-# ReviewCreateResponse
 ```json
 {
         "elements": [
