@@ -51,7 +51,7 @@
 |PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O|완료|
 |POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O|완료|
 |PATCH|/articles/offers/{offerId}|[가격채택](./가격채택)|O|완료|
-|GET|/articles/offers?tradeStatusCode={tradeStatusCode}|[내가 제안한 모든 게시글 조회(페이징)](./내가-제안한-모든-게시글-조회(페이징))|O|배포전|
+|GET|/articles/offers?tradeStatusCode={tradeStatusCode}|[내가 제안한 모든 게시글 조회(페이징)](./내가-제안한-모든-게시글-조회(페이징))|O|완료|
 
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|기타|
