@@ -22,6 +22,7 @@
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
 |GET|/articles/like-articles?tradeStatusCode={tradeStatusCode}|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O|수정|
+|PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O|완료|
 
 ## 리뷰
 |HTTP 메소드|URI|설명|인증여부|기타|
@@ -30,6 +31,14 @@
 |GET|/reviews?memberId={memberId}&role=seller|[특정 사용자가 판매자로서 받은 후기 조회(페이징)](./판매_후기_조회)|X|완료|
 |GET|/reviews/me?articleId={articleId}|[내가 남긴 후기 단건조회](./내가-남긴-후기-단건조회)|O|완료|
 |POST|/reviews?articleId={articleId}|[거래후기 남기기](./거래후기-남기기)|O|완료|
+
+## Offer
+|HTTP 메소드|URI|설명|인증여부|기타|
+|--|--|--|--|--|
+|GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|완료|
+|GET|/articles/offers?tradeStatusCode={tradeStatusCode}|[내가 제안한 모든 게시글 조회(페이징)](./내가-제안한-모든-게시글-조회(페이징))|O|완료|
+|POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O|완료|
+|PATCH|/articles/offers/{offerId}|[가격채택](./가격채택)|O|완료|
 
 ## 게시글
 |HTTP 메소드|URI|설명|인증여부|기타|
@@ -43,15 +52,11 @@
 |GET|/articles?memberId={memberId}&tradeStatusCode=8|[사용자가 거래완료한 게시글 조회(페이징)](.사용자가_판매완료한_게시글_조회(페이징))|X|완료|
 |GET|/articles?memberId={memberId}|[사용자가 작성한 게시글 모두 조회(페이징)](.사용자가_작성한_게시글_모두_조회(페이징))|X|완료|
 |GET|/articles/{articleId}|[게시글 단건 조회](./게시글_단건_조회)|X|완료|
-|GET|/articles/{articleId}/offers|[단건 게시글 offer리스트 조회](./단건_게시글_offer리스트_조회)|X|완료|
 |GET|/articles/{articleId}/imageUrls|[단건 게시글 이미지URL 전체 조회](./단건_게시글_이미지_조회)|X|완료|
 |PATCH|/articles/{articleId}/tradeStatus|[상품 판매 상태 변경](./상품_판매_상태_변경)|O|완료|
 |DELETE|/articles/{articleId}|[게시글 삭제](./게시글_삭제)|O|완료|
 |GET|/articles/infos|[code-name 형태의 정보 제공](./code-name_형태의_정보_제공)|X|완료|
-|PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O|완료|
-|POST|/articles/{articleId}/offers|[가격제안](./가격제안)|O|완료|
-|PATCH|/articles/offers/{offerId}|[가격채택](./가격채택)|O|완료|
-|GET|/articles/offers?tradeStatusCode={tradeStatusCode}|[내가 제안한 모든 게시글 조회(페이징)](./내가-제안한-모든-게시글-조회(페이징))|O|완료|
+
 
 ## 쪽지
 |HTTP 메소드|URI|설명|인증여부|기타|
