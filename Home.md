@@ -4,8 +4,7 @@
 
 ### API 명세서
 - [API docs](./API)
-- [로컬환경 Swagger](http://localhost:8080/swagger-ui/index.html#/) 
-- [배포환경 Swagger](http://54.180.35.183:8080/swagger-ui/index.html#/)
+- [Swagger](http://54.180.35.183:8080/swagger-ui/index.html#/)
 
 ### DB 생성 SQL
 - [DB 생성 SQL](./db_creation_sql)
