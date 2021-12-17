@@ -513,16 +513,19 @@
 {
         "elements": [
             {
+                "messageId" : "10",
                 "content": "offer 쪽지",
                 "isSendMessage": true,
                 "createdDate": "2021-12-15T00:12:43"
             },
             {
+                "messageId" : "8",
                 "content": "일반 쪽지 member 2-> member 1",
                 "isSendMessage": true,
                 "createdDate": "2021-12-15T00:13:49"
             },
             {
+                "messageId" : "6",
                 "content": "일반 쪽지 member 1->member 2",
                 "isSendMessage": false,
                 "createdDate": "2021-12-15T00:15:31"
