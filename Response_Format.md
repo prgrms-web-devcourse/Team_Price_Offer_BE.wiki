@@ -185,7 +185,8 @@
       "id": 1,
       "nickname": "awesomeo184",
       "address": "동대문구 회기동",
-      "offerLevel": 1
+      "offerLevel": 1,
+      "profileImageUrl": "http://sss"
     },
     "articleId": 2,
     "price": 1500,
@@ -207,7 +208,8 @@
               "id": 1,
               "nickname": "awesomeo184",
               "address": "동대문구 회기동",
-              "offerLevel": 2
+              "offerLevel": 2,
+              "profileImageUrl": "http://sss"
            },
            "articleId": 2,
            "price": 1500,
@@ -220,7 +222,8 @@
               "id": 2,
               "nickname": "awesomeo184",
               "address": "동대문구 회기동",
-              "offerLevel": 2
+              "offerLevel": 2,
+              "profileImageUrl": "http://sss"
            },
            "articleId": 2,
            "price": 1700,
