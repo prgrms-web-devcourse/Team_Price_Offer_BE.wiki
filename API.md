@@ -72,7 +72,7 @@
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
 |GET|/search?title={title}|[article 제목으로 검색](./키워드_검색(필터링))|X||
-|GET|/search/filters|[필터 검색](./필터_검색))|x|완료|
+|GET|/search/filters|[필터 검색](./필터_검색)|x|완료|
 
 ## 이미지 URL 변환
 |HTTP 메소드|URI|설명|인증여부|기타|
