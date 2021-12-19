@@ -7,7 +7,7 @@
 |POST|/members|[회원가입](./회원가입)|X|완료|
 |POST|/members/login|[email로그인](./email로그인)|X|완료|
 |GET|/members?email={email}|[email중복확인](./email중복확인)|X|완료|
-|DELETE|/members|[회원탈퇴](./회원탈퇴)|O||
+|DELETE|/members|[회원탈퇴](./회원탈퇴)|O|완료|
 
 
 ## 사용자
@@ -21,7 +21,7 @@
 ## 찜
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
-|GET|/articles/like-articles?tradeStatusCode={tradeStatusCode}|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O|수정|
+|GET|/articles/like-articles?tradeStatusCode={tradeStatusCode}|[사용자가 찜한 게시글 조회(페이징)](.사용자가_좋아한_게시글_조회(페이징))|O|완료|
 |PUT|/articles/{articleId}/like|[게시글 좋아요 상태 변경](./게시글_좋아요_상태_변경)|O|완료|
 
 ## 리뷰
