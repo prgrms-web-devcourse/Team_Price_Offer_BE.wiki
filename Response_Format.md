@@ -268,7 +268,7 @@
 
 
 # Reviews
-* 타사용자의 프로필에서 리뷰조회시, isWritingAvailableFromCurrentMember는 항상 false로 반환
+* 타사용자의 프로필에서 리뷰조회시, isWritingAvailableFromCurrentMember는 반환되지 않음.
 ```json
 {
   "elements": [
