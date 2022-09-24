@@ -580,7 +580,8 @@
                     "content": "제안 쪽지 2->1 offer 2 article 2",
                     "createdDate": "2021-12-15T13:55:19"
                 },
-                "messageRoomId": 4
+                "messageRoomId": 4,
+                "messageRoomType" : "purchase"
             },
             {
                 "userInfo": {
@@ -594,6 +595,7 @@
                     "createdDate": "2021-12-15T13:55:08"
                 },
                 "messageRoomId": 2
+                "messageRoomType" : "sale"
             }
         ],
         "pageInfo": {
